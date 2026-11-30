@@ -2,9 +2,11 @@
 """Sign the index with an Ed25519 key, producing a detached signature.
 
     python tools/sign_index.py site/index.plPackageIndex
+    python tools/sign_index.py site/index.plPackageIndex site/engines.json site/launcher.json site/samples.json
 
 Reads the private key from REGISTRY_SIGNING_KEY (a PEM PKCS#8 block, or a path
-to one) and writes <index>.sig next to the input, plus site/registry.pub.
+to one) and writes <file>.sig next to each input, plus registry.pub beside them.
+The signature is the raw 64-byte Ed25519 signature of the file's exact bytes.
 
 Why this matters: blob hashes make the artifacts tamper-evident, but only if the
 hashes themselves are trustworthy. Anything that can rewrite the index can point
@@ -59,33 +61,39 @@ def load_key():
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Sign the package index.")
-    ap.add_argument("index", nargs="?", help="path to index.plPackageIndex")
+    ap = argparse.ArgumentParser(description="Sign the package index and the launcher catalogue.")
+    ap.add_argument("files", nargs="*", metavar="file",
+                    help="files to sign, e.g. site/index.plPackageIndex site/engines.json")
     ap.add_argument("--generate", action="store_true", help="print a fresh keypair and exit")
     args = ap.parse_args()
 
     if args.generate:
         generate()
         return 0
-    if not args.index:
-        ap.error("index path is required (or pass --generate)")
+    if not args.files:
+        ap.error("at least one file path is required (or pass --generate)")
 
     key = load_key()
-    with io.open(args.index, "rb") as fh:
-        payload = fh.read()
+    pub = key.public_key().public_bytes(
+        encoding=serialization.Encoding.PEM,
+        format=serialization.PublicFormat.SubjectPublicKeyInfo)
 
-    sig = key.sign(payload)
-    with io.open(args.index + ".sig", "wb") as fh:
-        fh.write(sig)
+    pub_dirs = []
+    for path in args.files:
+        with io.open(path, "rb") as fh:
+            payload = fh.read()
+        with io.open(path + ".sig", "wb") as fh:
+            fh.write(key.sign(payload))
+        print("signed %s (%d bytes) -> %s.sig" % (path, len(payload), path))
+        folder = os.path.dirname(os.path.abspath(path))
+        if folder not in pub_dirs:
+            pub_dirs.append(folder)
 
-    pub_path = os.path.join(os.path.dirname(os.path.abspath(args.index)), "registry.pub")
-    with io.open(pub_path, "wb") as fh:
-        fh.write(key.public_key().public_bytes(
-            encoding=serialization.Encoding.PEM,
-            format=serialization.PublicFormat.SubjectPublicKeyInfo))
-
-    print("signed %s (%d bytes) -> %s.sig" % (args.index, len(payload), args.index))
-    print("public key -> %s" % pub_path)
+    for folder in pub_dirs:
+        pub_path = os.path.join(folder, "registry.pub")
+        with io.open(pub_path, "wb") as fh:
+            fh.write(pub)
+        print("public key -> %s" % pub_path)
     return 0
 
 

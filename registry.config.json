@@ -6,6 +6,9 @@
   "blobLayout": "shard2",
   "artifactRepo": "PlasmaEngine/PlasmaPackages",
 
+  "pagesBase": "https://plasmaengine.github.io/PlasmaPackages",
+  "_pagesBaseComment": "Where GitHub Pages serves site/. The launcher catalogue (engines.json, launcher.json, samples.json) points its image URLs here, and tools/site_changed.py compares against it. The Registry host itself is supplied at run time via REGISTRY_URL, like BASEROW_URL.",
+
   "baserow": {
     "baseUrl": "",
     "_baseUrlComment": "Deliberately empty: this repo is public, so the catalogue host is supplied at run time via the BASEROW_URL environment variable (a repository variable in CI). Setting it here would publish your internal hostname.",

@@ -1,18 +1,24 @@
 name: Render index
 
-# The index is a generated file, not a service. This job reads every Approved
-# version out of Baserow, renders it, and deploys it to Pages.
+# The index and the launcher catalogue are generated files, not a service. This job
+# reads every Approved version and every approved engine, launcher release and sample
+# out of the catalogue, renders them, signs them, and deploys them to Pages.
 #
-# Three triggers on purpose:
-#   repository_dispatch  Baserow's webhook fires this the moment someone flips
-#                        a version to Approved, so publishing feels immediate
-#   schedule             a nightly safety net, so a missed webhook delays the
-#                        index by hours rather than indefinitely
-#   workflow_dispatch    manual re-render when you want one
+# Triggers:
+#   repository_dispatch  the catalogue's webhook fires this the moment someone
+#                        approves something, so publishing feels immediate
+#   schedule             every 15 minutes, so a missed webhook delays publishing by
+#                        minutes; the nightly run is kept as a separate safety net
+#   workflow_dispatch    manual re-render when you want one; always deploys
+#
+# Scheduled and webhook runs deploy only when the rendered site differs from what
+# Pages is serving (tools/site_changed.py), so the frequent schedule costs nothing
+# when nothing changed.
 on:
   repository_dispatch:
     types: [registry-changed]
   schedule:
+    - cron: '*/15 * * * *'
     - cron: '0 3 * * *'
   workflow_dispatch:
 
@@ -29,6 +35,11 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.compare.outputs.changed }}
+    env:
+      # Step-level `if` cannot see the secret itself, only whether it is set.
+      HAS_SIGNING_KEY: ${{ secrets.REGISTRY_SIGNING_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -37,10 +48,11 @@ jobs:
           python-version: '3.12'
 
       # BASEROW_URL is a repository variable rather than a committed setting, so
-      # this public repo never carries the catalogue hostname. It is read from
-      # either vars or secrets: it belongs in vars (it is a hostname, not a
-      # credential), but putting it in secrets is an easy mistake and would
-      # otherwise fail silently by falling back to seed/.
+      # this public repo never carries the catalogue hostname. It now points at the
+      # Registry, which serves the same read API. It is read from either vars or
+      # secrets: it belongs in vars (it is a hostname, not a credential), but putting
+      # it in secrets is an easy mistake and would otherwise fail silently by falling
+      # back to seed/.
       - name: Render index
         env:
           BASEROW_URL: ${{ vars.BASEROW_URL || secrets.BASEROW_URL }}
@@ -52,30 +64,73 @@ jobs:
             --out site/index.plPackageIndex \
             --stamp "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
+      # Engines, launcher releases and samples for the launcher, from the Registry's
+      # export, with every image copied into site/media/. No stamp, so an unchanged
+      # catalogue renders byte-identical. --keep-existing carries the deployed copy
+      # forward if the Registry is not configured or returns nothing.
+      - name: Render launcher catalogue
+        env:
+          REGISTRY_URL: ${{ vars.REGISTRY_URL || secrets.REGISTRY_URL }}
+          REGISTRY_TOKEN: ${{ secrets.REGISTRY_TOKEN }}
+        run: python tools/render_launcher_catalogue.py --keep-existing
+
       - name: Show what changed
         run: |
           echo '--- index ---'
           head -c 2000 site/index.plPackageIndex
           echo
           git diff --stat -- site/index.plPackageIndex || true
+          for f in engines launcher samples; do
+            if [ -f "site/$f.json" ]; then echo "--- $f.json ---"; head -c 1500 "site/$f.json"; echo; fi
+          done
 
-      # Signing is optional until a keypair exists. Once REGISTRY_SIGNING_KEY is
-      # set, an unsigned index should be treated as a failure rather than a warning:
-      # blob hashes only protect you if the hashes themselves are trustworthy.
-      - name: Sign index
-        if: ${{ env.REGISTRY_SIGNING_KEY != '' }}
+      # Signing is optional for the index until a keypair exists. The launcher refuses
+      # an unsigned catalogue, so publishing one without the key is a failure.
+      - name: Check signing key
+        if: ${{ env.HAS_SIGNING_KEY != 'true' }}
+        run: |
+          if ls site/engines.json site/launcher.json site/samples.json >/dev/null 2>&1; then
+            echo "::error::REGISTRY_SIGNING_KEY is not set, but the launcher catalogue only loads when signed."
+            exit 1
+          fi
+          echo "::warning::REGISTRY_SIGNING_KEY is not set - the index deploys unsigned."
+
+      # The engine and launcher embed site/registry.pub, so the signing key must match
+      # the committed public half; a changed registry.pub fails the run.
+      - name: Sign index and catalogue
+        if: ${{ env.HAS_SIGNING_KEY == 'true' }}
         env:
           REGISTRY_SIGNING_KEY: ${{ secrets.REGISTRY_SIGNING_KEY }}
         run: |
           python -m pip install --quiet cryptography
-          python tools/sign_index.py site/index.plPackageIndex
+          files="site/index.plPackageIndex"
+          for f in engines launcher samples; do
+            if [ -f "site/$f.json" ]; then files="$files site/$f.json"; fi
+          done
+          python tools/sign_index.py $files
+          git diff --exit-code -- site/registry.pub || {
+            echo "::error::REGISTRY_SIGNING_KEY does not match the committed site/registry.pub"
+            exit 1
+          }
+
+      - name: Compare with the deployed site
+        id: compare
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "manual run - deploying regardless"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            python tools/site_changed.py
+          fi
 
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ steps.compare.outputs.changed == 'true' }}
         with:
           path: site
 
   deploy:
     needs: render
+    if: ${{ needs.render.outputs.changed == 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
