@@ -7,79 +7,319 @@
     "This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."
   ],
   "packages": [
-    {"id": "plasma.ai", "previousVersion": "1.5.2", "version": "1.6.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.amplitude", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.angelscript", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.audio", "previousVersion": "2.2.2", "version": "2.3.0", "changes": [
-      "Audio Graph: 49 node types, subgraphs, samples and audition in the editor.",
-      "HRTF spatialiser and headphone mode: FFT partitioned convolver, the built-in SADIE II KEMAR set, a parametric head while no measured set is loaded, near-field cues, profiles, a profiler and a script API.",
-      "HRTF Set asset: imports SOFA files in the editor and bakes them like the built-in set, with direction and response previews.",
-      "Spatial mode per audio event: Auto, Always HRTF or Panned only.",
-      "Event Doppler and sound cones with an outer low pass on both spatial paths.",
-      "Audio Event Fade In and Fade Out in milliseconds, with frame-exact stop fades.",
-      "Headphone mode is level-matched to speaker panning and never louder, with a -1 dBFS safety limiter.",
-      "Headphone detection on macOS and Linux.",
-      "HRTF demo sample: seven sources around the listener, with H to switch between HRTF and panning."
-    ]},
-    {"id": "plasma.cameras", "previousVersion": "1.1.2", "version": "1.2.0", "changes": ["Camera modifiers build in separate translation units, so unity builds compile."]},
-    {"id": "plasma.csharp", "previousVersion": "1.4.2", "version": "1.5.0", "changes": [
-      "C# compiles without a .NET SDK: a bundled, pinned Roslyn compiler with .NET reference assemblies and vendored NuGet packages. Editor builds use an installed SDK first, release builds always use the bundled compiler, and every build logs the compiler path.",
-      "Generation shadow copies are per process and start empty, so a file left by an earlier host no longer turns every in-place update into a full reload."
-    ]},
-    {"id": "plasma.diversion", "previousVersion": "0.3.2", "version": "0.4.0", "changes": ["Unity builds compile: the editor plugin builds without unity batches and its panels no longer share file-local names."]},
-    {"id": "plasma.eos", "previousVersion": "1.2.2", "version": "1.3.0", "changes": ["Unity builds compile: the matchmaking lobby bucket default has its own name."]},
-    {"id": "plasma.fluid", "previousVersion": "0.4.2", "version": "0.5.0", "changes": ["Fluid volumes read the global rain from the weather world module, as the weather component no longer has a rain value."]},
-    {"id": "plasma.fmod", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Unity builds compile: the resource loader event path helper has its own name."]},
-    {"id": "plasma.fps", "previousVersion": "1.0.0", "version": "1.1.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.fsr", "previousVersion": "1.0.0", "version": "1.1.0", "changes": [
-      "FSR Frame Generation, Ray Regeneration and Anti-Lag 2 on D3D12, for the engine's frame generation, ray reconstruction and low-latency frameworks.",
-      "Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy."
-    ]},
-    {"id": "plasma.gamecomponents", "previousVersion": "2.1.2", "version": "2.2.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.gameui", "previousVersion": "1.5.2", "version": "1.6.0", "changes": ["Ships the engine 0.13.0 GameUi runtime."]},
-    {"id": "plasma.jolt", "previousVersion": "1.3.2", "version": "1.4.0", "changes": [
-      "Character cloth: a Cloth asset and Cloth window cook garments of an animated mesh with fabric presets and skeleton colliders, preview them live with a clip and wind, and paint the max distance, backstop and stiffness maps.",
-      "Cloth runtime: a stretch limit that holds garments at their length, colliders fitted from the skin, budgets per quality tier, bone chains that stand in for a garment out of budget, and paused worlds that keep their cloth.",
-      "Cloth window stress test: a timeline with clips, drag, turn and teleport tests, Fit From Skin, and handles to move and turn colliders. Create Cloth in the Animated Mesh window.",
-      "Jolt cloth materials are bound in the mesh render data."
-    ]},
-    {"id": "plasma.kraut", "previousVersion": "1.5.2", "version": "1.6.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.materialx", "previousVersion": "0.3.2", "version": "0.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.mcp", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["The readme says what the package does and points at the user guide."]},
-    {"id": "plasma.modeling", "previousVersion": "0.3.2", "version": "0.4.0", "changes": [
-      "Modeling tools move from the Modeling tab into an overlay in each view, with sections per mode, a health chip and an Esc ladder.",
-      "A marking menu on Space reaches every modeling tool: a ring per mode with sub-menus, a list for the rest, and dimmed tools that cannot run.",
-      "Unity builds compile: the CSG position key has its own name and the editor plugin builds without unity batches."
-    ]},
-    {"id": "plasma.networking", "previousVersion": "1.4.2", "version": "1.5.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.openxr", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.particles", "previousVersion": "1.10.2", "version": "1.11.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.procgen", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Unity builds compile: the volume category in the task utilities has its own name."]},
-    {"id": "plasma.renderdoc", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.rmlui", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.sequencer", "previousVersion": "0.3.2", "version": "0.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.steam", "previousVersion": "1.2.2", "version": "1.3.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.terrain", "previousVersion": "1.4.0", "version": "1.5.0", "changes": [
-      "Terrain mode in the editor: sculpt (raise, lower, smooth, flatten, noise), paint layers and cut holes in heightfields with live previews, one undo step per stroke across tiles and partition cells.",
-      "Pattern and Erode brushes: built-in and image patterns, stamped or tiled with rotation and scale; thermal and seeded hydraulic erosion across tiles with a deposit layer.",
-      "Terrain Brush asset (.plTerrainBrushAsset): brush presets with thumbnails, shown in a Brushes panel with keys 1 to 8, New brush and Save to asset.",
-      "Terrain Layers panel along the view's edge: add a layer from a texture, delete or lock layers, open a layer's texture or the material, and collapse the panel to a tab.",
-      "Quick-pick ring on Space for layers and brushes, with Radius, Strength and Softness sliders in its centre.",
-      "Tiles tab extends a terrain: click a free slot beside it to add a tile whose heights continue the shared edges.",
-      "Layers blend by height with noise-warped interpolation, and Paint and Erase fall off over at least two vertices so painted edges never step along the grid.",
-      "MCP tools terrain_stroke, terrain_brushes, terrain_layers and terrain_add_tile.",
-      "Terrain systems no longer race the renderer: views bind a per-frame snapshot of the published textures."
-    ]},
-    {"id": "plasma.usd", "previousVersion": "0.4.0", "version": "0.5.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.vegetation", "previousVersion": "0.4.2", "version": "0.5.0", "changes": ["The toolbar holds only the paint tool; Fill stays in the Scene menu and the Vegetation panel, and the panel uses the vegetation type icon."]},
-    {"id": "plasma.visualscript", "previousVersion": "1.4.2", "version": "1.5.0", "changes": ["Dragging a wire onto empty canvas ranks the node palette by the script data type of the wire."]},
-    {"id": "plasma.water", "previousVersion": "2.0.1", "version": "2.1.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.xboxcontroller", "previousVersion": "1.3.2", "version": "1.4.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]},
-    {"id": "plasma.xess", "previousVersion": "1.0.0", "version": "1.1.0", "changes": [
-      "XeSS 3 Frame Generation and Xe Low Latency on D3D12, for the engine's frame generation and low-latency frameworks.",
-      "Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy.",
-      "The plugin builds as one unity file."
-    ]},
-    {"id": "plasma.xrtoolkit", "previousVersion": "1.0.0", "version": "1.1.0", "changes": ["Rebuilt for engine 0.13.0; no functional changes."]}
+    {
+      "id": "plasma.ai",
+      "previousVersion": "1.5.2",
+      "version": "1.6.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.amplitude",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.angelscript",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.audio",
+      "previousVersion": "2.2.2",
+      "version": "2.3.0",
+      "changes": [
+        "Audio Graph: 49 node types, subgraphs, samples and audition in the editor.",
+        "HRTF spatialiser and headphone mode: FFT partitioned convolver, the built-in SADIE II KEMAR set, a parametric head while no measured set is loaded, near-field cues, profiles, a profiler and a script API.",
+        "HRTF Set asset: imports SOFA files in the editor and bakes them like the built-in set, with direction and response previews.",
+        "Spatial mode per audio event: Auto, Always HRTF or Panned only.",
+        "Event Doppler and sound cones with an outer low pass on both spatial paths.",
+        "Audio Event Fade In and Fade Out in milliseconds, with frame-exact stop fades.",
+        "Headphone mode is level-matched to speaker panning and never louder, with a -1 dBFS safety limiter.",
+        "Headphone detection on macOS and Linux.",
+        "HRTF demo sample: seven sources around the listener, with H to switch between HRTF and panning."
+      ]
+    },
+    {
+      "id": "plasma.cameras",
+      "previousVersion": "1.1.2",
+      "version": "1.2.0",
+      "changes": [
+        "Camera modifiers build in separate translation units, so unity builds compile."
+      ]
+    },
+    {
+      "id": "plasma.csharp",
+      "previousVersion": "1.4.2",
+      "version": "1.5.0",
+      "changes": [
+        "C# compiles without a .NET SDK: a bundled, pinned Roslyn compiler with .NET reference assemblies and vendored NuGet packages. Editor builds use an installed SDK first, release builds always use the bundled compiler, and every build logs the compiler path.",
+        "Generation shadow copies are per process and start empty, so a file left by an earlier host no longer turns every in-place update into a full reload."
+      ]
+    },
+    {
+      "id": "plasma.diversion",
+      "previousVersion": "0.3.2",
+      "version": "0.4.0",
+      "changes": [
+        "Unity builds compile: the editor plugin builds without unity batches and its panels no longer share file-local names."
+      ]
+    },
+    {
+      "id": "plasma.dlss",
+      "previousVersion": "",
+      "version": "2.0.0",
+      "changes": [
+        "First registry release. NVIDIA DLSS through the Streamline SDK on D3D12: Super Resolution and DLAA, Ray Reconstruction, Frame Generation and Multi Frame Generation, and Reflex, through the engine upscaler, frame generation and low-latency frameworks.",
+        "The plugin contains no NVIDIA code and ships no NVIDIA runtime: a game ships the signed Streamline DLLs (sl.*.dll, nvngx_dlss*.dll) from the Streamline release next to its executable, and follows NVIDIA's DLSS branding and notification terms."
+      ]
+    },
+    {
+      "id": "plasma.eos",
+      "previousVersion": "1.2.2",
+      "version": "1.3.0",
+      "changes": [
+        "Unity builds compile: the matchmaking lobby bucket default has its own name."
+      ]
+    },
+    {
+      "id": "plasma.fluid",
+      "previousVersion": "0.4.2",
+      "version": "0.5.0",
+      "changes": [
+        "Fluid volumes read the global rain from the weather world module, as the weather component no longer has a rain value."
+      ]
+    },
+    {
+      "id": "plasma.fmod",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Unity builds compile: the resource loader event path helper has its own name."
+      ]
+    },
+    {
+      "id": "plasma.fps",
+      "previousVersion": "1.0.0",
+      "version": "1.1.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.fsr",
+      "previousVersion": "1.0.0",
+      "version": "1.1.0",
+      "changes": [
+        "FSR Frame Generation, Ray Regeneration and Anti-Lag 2 on D3D12, for the engine's frame generation, ray reconstruction and low-latency frameworks.",
+        "Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy."
+      ]
+    },
+    {
+      "id": "plasma.gamecomponents",
+      "previousVersion": "2.1.2",
+      "version": "2.2.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.gameui",
+      "previousVersion": "1.5.2",
+      "version": "1.6.0",
+      "changes": [
+        "Ships the engine 0.13.0 GameUi runtime."
+      ]
+    },
+    {
+      "id": "plasma.jolt",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Character cloth: a Cloth asset and Cloth window cook garments of an animated mesh with fabric presets and skeleton colliders, preview them live with a clip and wind, and paint the max distance, backstop and stiffness maps.",
+        "Cloth runtime: a stretch limit that holds garments at their length, colliders fitted from the skin, budgets per quality tier, bone chains that stand in for a garment out of budget, and paused worlds that keep their cloth.",
+        "Cloth window stress test: a timeline with clips, drag, turn and teleport tests, Fit From Skin, and handles to move and turn colliders. Create Cloth in the Animated Mesh window.",
+        "Jolt cloth materials are bound in the mesh render data."
+      ]
+    },
+    {
+      "id": "plasma.kraut",
+      "previousVersion": "1.5.2",
+      "version": "1.6.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.materialx",
+      "previousVersion": "0.3.2",
+      "version": "0.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.mcp",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "The readme says what the package does and points at the user guide."
+      ]
+    },
+    {
+      "id": "plasma.modeling",
+      "previousVersion": "0.3.2",
+      "version": "0.4.0",
+      "changes": [
+        "Modeling tools move from the Modeling tab into an overlay in each view, with sections per mode, a health chip and an Esc ladder.",
+        "A marking menu on Space reaches every modeling tool: a ring per mode with sub-menus, a list for the rest, and dimmed tools that cannot run.",
+        "Unity builds compile: the CSG position key has its own name and the editor plugin builds without unity batches."
+      ]
+    },
+    {
+      "id": "plasma.networking",
+      "previousVersion": "1.4.2",
+      "version": "1.5.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.openxr",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.particles",
+      "previousVersion": "1.10.2",
+      "version": "1.11.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.procgen",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Unity builds compile: the volume category in the task utilities has its own name."
+      ]
+    },
+    {
+      "id": "plasma.renderdoc",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.rmlui",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.sequencer",
+      "previousVersion": "0.3.2",
+      "version": "0.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.steam",
+      "previousVersion": "1.2.2",
+      "version": "1.3.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.terrain",
+      "previousVersion": "1.4.0",
+      "version": "1.5.0",
+      "changes": [
+        "Terrain mode in the editor: sculpt (raise, lower, smooth, flatten, noise), paint layers and cut holes in heightfields with live previews, one undo step per stroke across tiles and partition cells.",
+        "Pattern and Erode brushes: built-in and image patterns, stamped or tiled with rotation and scale; thermal and seeded hydraulic erosion across tiles with a deposit layer.",
+        "Terrain Brush asset (.plTerrainBrushAsset): brush presets with thumbnails, shown in a Brushes panel with keys 1 to 8, New brush and Save to asset.",
+        "Terrain Layers panel along the view's edge: add a layer from a texture, delete or lock layers, open a layer's texture or the material, and collapse the panel to a tab.",
+        "Quick-pick ring on Space for layers and brushes, with Radius, Strength and Softness sliders in its centre.",
+        "Tiles tab extends a terrain: click a free slot beside it to add a tile whose heights continue the shared edges.",
+        "Layers blend by height with noise-warped interpolation, and Paint and Erase fall off over at least two vertices so painted edges never step along the grid.",
+        "MCP tools terrain_stroke, terrain_brushes, terrain_layers and terrain_add_tile.",
+        "Terrain systems no longer race the renderer: views bind a per-frame snapshot of the published textures."
+      ]
+    },
+    {
+      "id": "plasma.usd",
+      "previousVersion": "0.4.0",
+      "version": "0.5.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.vegetation",
+      "previousVersion": "0.4.2",
+      "version": "0.5.0",
+      "changes": [
+        "The toolbar holds only the paint tool; Fill stays in the Scene menu and the Vegetation panel, and the panel uses the vegetation type icon."
+      ]
+    },
+    {
+      "id": "plasma.visualscript",
+      "previousVersion": "1.4.2",
+      "version": "1.5.0",
+      "changes": [
+        "Dragging a wire onto empty canvas ranks the node palette by the script data type of the wire."
+      ]
+    },
+    {
+      "id": "plasma.water",
+      "previousVersion": "2.0.1",
+      "version": "2.1.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.xboxcontroller",
+      "previousVersion": "1.3.2",
+      "version": "1.4.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.xess",
+      "previousVersion": "1.0.0",
+      "version": "1.1.0",
+      "changes": [
+        "XeSS 3 Frame Generation and Xe Low Latency on D3D12, for the engine's frame generation and low-latency frameworks.",
+        "Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy.",
+        "The plugin builds as one unity file."
+      ]
+    },
+    {
+      "id": "plasma.xrtoolkit",
+      "previousVersion": "1.0.0",
+      "version": "1.1.0",
+      "changes": [
+        "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    }
   ]
 }

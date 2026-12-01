@@ -2105,6 +2105,37 @@ Package
 
 Package
 {
+	string %Id{"plasma.dlss"}
+	string %DisplayName{"NVIDIA DLSS"}
+	string %Category{"Rendering"}
+	string %Publisher{"PlasmaTechnology"}
+	string %License{"MIT"}
+	string %Description{"NVIDIA DLSS through the Streamline SDK on D3D12 with NVIDIA RTX GPUs: Super Resolution and DLAA (Rendering.Upscaler = DLSS), Ray Reconstruction (Rendering.Upscaler.RayReconstruction, pipelines with the path tracing pass), Frame Generation and Multi Frame Generation (Rendering.FrameGeneration = DLSS, RTX 40 series and newer), and Reflex (Rendering.LowLatency). Vulkan is not supported yet. The plugin contains no NVIDIA code and ships no NVIDIA runtime: a game ships the signed Streamline DLLs (sl.*.dll, nvngx_dlss*.dll) from the Streamline release next to its executable. Can be installed alongside the other upscaler packages; the game settings choose between them."}
+	string %Provides{"bundle:DLSS"}
+
+	Version
+	{
+		string %Version{"2.0.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"acb25c8ce2843a19d578fa373c3a95c3f3cfbe2aff208b76ec0708aaaa48e08f"}
+		string %BannerSha{"c851a222b3959e3b1ef402cbdb904c9af7c567f742af0b7e4614f3414b9679ef"}
+		string %Changelog{"plasma.dlss 2.0.0 (previous: first registry release)
+
+- First registry release. NVIDIA DLSS through the Streamline SDK on D3D12: Super Resolution and DLAA, Ray Reconstruction, Frame Generation and Multi Frame Generation, and Reflex, through the engine upscaler, frame generation and low-latency frameworks.
+- The plugin contains no NVIDIA code and ships no NVIDIA runtime: a game ships the signed Streamline DLLs (sl.*.dll, nvngx_dlss*.dll) from the Streamline release next to its executable, and follows NVIDIA's DLSS branding and notification terms.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev."}
+		Component { string %Name{"manifest"} string %Sha256{"6256c082b3830480488f27f02f24a8b60b2a2bb93c4c71bfcee9bd1e166e3a8f"} int32 %Bytes{1977} }
+		Component { string %Name{"icon"} string %Sha256{"acb25c8ce2843a19d578fa373c3a95c3f3cfbe2aff208b76ec0708aaaa48e08f"} int32 %Bytes{4031} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"b06f29d6b671cc29670a11bf03d86810a75c47c0bfe01c89d8661891722a0f42"} int32 %Bytes{50474} }
+		Component { string %Name{"banner"} string %Sha256{"c851a222b3959e3b1ef402cbdb904c9af7c567f742af0b7e4614f3414b9679ef"} int32 %Bytes{15893} }
+	}
+}
+
+Package
+{
 	string %Id{"plasma.eos"}
 	string %DisplayName{"Epic Online Services"}
 	string %Category{"Networking"}
