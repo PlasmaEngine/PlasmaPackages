@@ -56,6 +56,18 @@
       ]
     },
     {
+      "id": "plasma.crowd",
+      "previousVersion": "",
+      "version": "0.1.0",
+      "changes": [
+        "First registry release. Data-oriented crowd simulation for up to 100,000 agents on a fixed tick, with event-driven level of detail, city flow fields, squads and safe zones, and deterministic replay.",
+        "Avoidance through Detour's obstacle avoidance: agents pick a way round, slow down or wait instead of bumping, and groups steer round each other ahead of time.",
+        "Crowd rendering through baked animation and batched skinning; the far tier reads its poses from a shared baked pose table.",
+        "The simulation ticks on a background task between frames, so extraction and rendering do not wait for it.",
+        "Interest-managed replication for two-player sessions, a fly camera, an optional outline material and an ImGui debug panel with draw and simulation settings."
+      ]
+    },
+    {
       "id": "plasma.csharp",
       "previousVersion": "1.4.2",
       "version": "1.5.0",
@@ -221,6 +233,17 @@
       "version": "1.4.0",
       "changes": [
         "Rebuilt for engine 0.13.0; no functional changes."
+      ]
+    },
+    {
+      "id": "plasma.riglogic",
+      "previousVersion": "",
+      "version": "1.0.0",
+      "changes": [
+        "First registry release. MetaHuman characters from their DNA files, with the face and body rigs evaluated natively by Epic's OpenRigLogic 5.8 (MIT, vendored): no Unreal runtime dependency.",
+        "Imports meshes, LODs, skeleton, all skin influences, blend shapes and the neutral pose from a DNA file through the regular Skeleton and Animated Mesh assets.",
+        "A RigLogic Rig asset holds the rig; the RigLogic component drives facial joints, blend shapes and wrinkle-map weights from named controls.",
+        "MetaHuman skin shaders; animated maps share one sampler per map group so the head never exhausts the sampler heap."
       ]
     },
     {

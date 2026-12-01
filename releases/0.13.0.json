@@ -219,6 +219,27 @@
       ]
     },
     {
+      "id": "plasma.crowd",
+      "version": "0.1.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "f7ce25dd0dfa06044c7430ef3cf79d3f375ad88fc917dca6356c6c7411021cdd",
+          "bytes": 2444
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "680673b7a6ecf96824b50d595c5553375042da6d76ad1c0a670ff80f106624ee",
+          "bytes": 277129
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "76e50acfce42d5cb9ded0cb4569d8753f442dd67f1f241f785f51ac6327f99ee",
+          "bytes": 62763
+        }
+      ]
+    },
+    {
       "id": "plasma.csharp",
       "version": "1.5.0",
       "components": [
@@ -980,6 +1001,37 @@
           "name": "sdk-win64",
           "sha256": "449cdd7325238d3b46b70298bf0a6d5a24f80a154298ccae4417e595da233221",
           "bytes": 13879
+        }
+      ]
+    },
+    {
+      "id": "plasma.riglogic",
+      "version": "1.0.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "9212c9950c7be0f286ac7b5fc11f8cee069a88d6a3bd3ca6341b5d28b429bfab",
+          "bytes": 4626
+        },
+        {
+          "name": "manifest",
+          "sha256": "09d5585433a43386790c76f24617e682c67bca135650fdd944c3a3da0fe455a2",
+          "bytes": 2871
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "da6d73658fbce64470de4dc7990ae7a8c429bb7007cc93144716a6489caa6a22",
+          "bytes": 1447064
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "e462f99e5ed69c575eda44d35804354016f98446d4f5bde7f7be0d260e0eeae0",
+          "bytes": 1283616
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "386c076127e748ea311481ba3a0f714e8dfb85d27ec2f57c8eb9c9c6eda6e0ed",
+          "bytes": 27084
         }
       ]
     },

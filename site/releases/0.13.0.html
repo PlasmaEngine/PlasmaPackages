@@ -13,6 +13,7 @@
 <li><a href="#plasma.angelscript">plasma.angelscript 1.4.0</a></li>
 <li><a href="#plasma.audio">plasma.audio 2.3.0</a></li>
 <li><a href="#plasma.cameras">plasma.cameras 1.2.0</a></li>
+<li><a href="#plasma.crowd">plasma.crowd 0.1.0</a></li>
 <li><a href="#plasma.csharp">plasma.csharp 1.5.0</a></li>
 <li><a href="#plasma.diversion">plasma.diversion 0.4.0</a></li>
 <li><a href="#plasma.dlss">plasma.dlss 2.0.0</a></li>
@@ -33,6 +34,7 @@
 <li><a href="#plasma.particles">plasma.particles 1.11.0</a></li>
 <li><a href="#plasma.procgen">plasma.procgen 1.4.0</a></li>
 <li><a href="#plasma.renderdoc">plasma.renderdoc 1.4.0</a></li>
+<li><a href="#plasma.riglogic">plasma.riglogic 1.0.0</a></li>
 <li><a href="#plasma.rmlui">plasma.rmlui 1.4.0</a></li>
 <li><a href="#plasma.sequencer">plasma.sequencer 0.4.0</a></li>
 <li><a href="#plasma.steam">plasma.steam 1.3.0</a></li>
@@ -67,6 +69,13 @@
 </ul></section>
 <section id="plasma.cameras"><h2>plasma.cameras 1.2.0</h2><p class="meta">Previous: 1.1.2</p><ul>
 <li>Camera modifiers build in separate translation units, so unity builds compile.</li>
+</ul></section>
+<section id="plasma.crowd"><h2>plasma.crowd 0.1.0</h2><p class="meta">Previous: First registry release</p><ul>
+<li>First registry release. Data-oriented crowd simulation for up to 100,000 agents on a fixed tick, with event-driven level of detail, city flow fields, squads and safe zones, and deterministic replay.</li>
+<li>Avoidance through Detour&#x27;s obstacle avoidance: agents pick a way round, slow down or wait instead of bumping, and groups steer round each other ahead of time.</li>
+<li>Crowd rendering through baked animation and batched skinning; the far tier reads its poses from a shared baked pose table.</li>
+<li>The simulation ticks on a background task between frames, so extraction and rendering do not wait for it.</li>
+<li>Interest-managed replication for two-player sessions, a fly camera, an optional outline material and an ImGui debug panel with draw and simulation settings.</li>
 </ul></section>
 <section id="plasma.csharp"><h2>plasma.csharp 1.5.0</h2><p class="meta">Previous: 1.4.2</p><ul>
 <li>C# compiles without a .NET SDK: a bundled, pinned Roslyn compiler with .NET reference assemblies and vendored NuGet packages. Editor builds use an installed SDK first, release builds always use the bundled compiler, and every build logs the compiler path.</li>
@@ -135,6 +144,12 @@
 </ul></section>
 <section id="plasma.renderdoc"><h2>plasma.renderdoc 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
 <li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.riglogic"><h2>plasma.riglogic 1.0.0</h2><p class="meta">Previous: First registry release</p><ul>
+<li>First registry release. MetaHuman characters from their DNA files, with the face and body rigs evaluated natively by Epic&#x27;s OpenRigLogic 5.8 (MIT, vendored): no Unreal runtime dependency.</li>
+<li>Imports meshes, LODs, skeleton, all skin influences, blend shapes and the neutral pose from a DNA file through the regular Skeleton and Animated Mesh assets.</li>
+<li>A RigLogic Rig asset holds the rig; the RigLogic component drives facial joints, blend shapes and wrinkle-map weights from named controls.</li>
+<li>MetaHuman skin shaders; animated maps share one sampler per map group so the head never exhausts the sampler heap.</li>
 </ul></section>
 <section id="plasma.rmlui"><h2>plasma.rmlui 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
 <li>Rebuilt for engine 0.13.0; no functional changes.</li>

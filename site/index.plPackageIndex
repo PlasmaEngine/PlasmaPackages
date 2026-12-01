@@ -1542,6 +1542,39 @@ The third-person view, head bone and camera shake components used to ship with G
 
 Package
 {
+	string %Id{"plasma.crowd"}
+	string %DisplayName{"Crowd"}
+	string %Category{"Gameplay"}
+	string %Publisher{"PlasmaTechnology"}
+	string %License{"MIT"}
+	string %Description{"Data-oriented crowd simulation for 100,000 agents on a fixed tick with event-driven level of detail, city flow fields, squads and safe zones; deterministic replay; crowd rendering through baked animation and batched skinning; interest-managed replication for two-player sessions."}
+	string %Provides{"bundle:Crowd"}
+
+	Version
+	{
+		string %Version{"0.1.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %Changelog{"plasma.crowd 0.1.0 (previous: first registry release)
+
+- First registry release. Data-oriented crowd simulation for up to 100,000 agents on a fixed tick, with event-driven level of detail, city flow fields, squads and safe zones, and deterministic replay.
+- Avoidance through Detour's obstacle avoidance: agents pick a way round, slow down or wait instead of bumping, and groups steer round each other ahead of time.
+- Crowd rendering through baked animation and batched skinning; the far tier reads its poses from a shared baked pose table.
+- The simulation ticks on a background task between frames, so extraction and rendering do not wait for it.
+- Interest-managed replication for two-player sessions, a fly camera, an optional outline material and an ImGui debug panel with draw and simulation settings.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"runtime-win64"} string %Sha256{"680673b7a6ecf96824b50d595c5553375042da6d76ad1c0a670ff80f106624ee"} int32 %Bytes{277129} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"76e50acfce42d5cb9ded0cb4569d8753f442dd67f1f241f785f51ac6327f99ee"} int32 %Bytes{62763} }
+		Component { string %Name{"manifest"} string %Sha256{"f7ce25dd0dfa06044c7430ef3cf79d3f375ad88fc917dca6356c6c7411021cdd"} int32 %Bytes{2444} }
+	}
+}
+
+Package
+{
 	string %Id{"plasma.csharp"}
 	string %DisplayName{"C#"}
 	string %Category{"Scripting"}
@@ -7377,6 +7410,46 @@ Package
 		Component { string %Name{"runtime-win64"} string %Sha256{"a04840e91a79824ea208bdcb2910d1b5cd085f075ba02de6d51d66ae15baf01e"} int32 %Bytes{24475} }
 		Component { string %Name{"manifest"} string %Sha256{"c940a08ace2531784f6557e2cc794f7ce860fd9a83c511072ea24fb75fb9479c"} int32 %Bytes{2966} }
 		Component { string %Name{"tool"} string %Sha256{"d4354e2163bd84dede6cba5ea15beab9ec81abcd15eae839b0e274a9380e4053"} int32 %Bytes{9591367} bool %Optional{true} string %Label{"RenderDoc capture library (26 MB)"} }
+	}
+}
+
+Package
+{
+	string %Id{"plasma.riglogic"}
+	string %DisplayName{"MetaHuman RigLogic"}
+	string %Category{"Rendering"}
+	string %Publisher{"PlasmaTechnology"}
+	string %License{"MIT"}
+	string %Description{"MetaHuman characters in Plasma from their DNA files: the face and body rigs are evaluated natively with Epic's OpenRigLogic 5.8 (MIT, vendored), so there is no Unreal runtime dependency. Machine-learned behaviour is never loaded.
+
+Imports the meshes, LODs, skeleton, skin weights (all influences), blend shapes and neutral pose straight from a DNA file through the regular Skeleton and Animated Mesh assets. A RigLogic Rig asset holds the rig; the RigLogic component drives the facial joints, blend shapes and wrinkle-map weights from named controls, and follows the body for the joints both rigs share.
+
+Ships skin, eye, eye occlusion, tear line, teeth, mouth and eyelash materials built on the engine's skin and human shading.
+
+MetaHuman characters and textures are not included: they are your own exports under Epic's MetaHuman licence."}
+	string %Provides{"bundle:RigLogic"}
+
+	Version
+	{
+		string %Version{"1.0.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %Changelog{"plasma.riglogic 1.0.0 (previous: first registry release)
+
+- First registry release. MetaHuman characters from their DNA files, with the face and body rigs evaluated natively by Epic's OpenRigLogic 5.8 (MIT, vendored): no Unreal runtime dependency.
+- Imports meshes, LODs, skeleton, all skin influences, blend shapes and the neutral pose from a DNA file through the regular Skeleton and Animated Mesh assets.
+- A RigLogic Rig asset holds the rig; the RigLogic component drives facial joints, blend shapes and wrinkle-map weights from named controls.
+- MetaHuman skin shaders; animated maps share one sampler per map group so the head never exhausts the sampler heap.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"manifest"} string %Sha256{"09d5585433a43386790c76f24617e682c67bca135650fdd944c3a3da0fe455a2"} int32 %Bytes{2871} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"386c076127e748ea311481ba3a0f714e8dfb85d27ec2f57c8eb9c9c6eda6e0ed"} int32 %Bytes{27084} }
+		Component { string %Name{"assets"} string %Sha256{"9212c9950c7be0f286ac7b5fc11f8cee069a88d6a3bd3ca6341b5d28b429bfab"} int32 %Bytes{4626} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"da6d73658fbce64470de4dc7990ae7a8c429bb7007cc93144716a6489caa6a22"} int32 %Bytes{1447064} }
+		Component { string %Name{"editor-win64"} string %Sha256{"e462f99e5ed69c575eda44d35804354016f98446d4f5bde7f7be0d260e0eeae0"} int32 %Bytes{1283616} }
 	}
 }
 
