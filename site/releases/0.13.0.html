@@ -1,0 +1,177 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlasmaEngine 0.13.0 package changelists</title>
+<style>body{max-width:900px;margin:40px auto;padding:0 24px;font:16px/1.65 system-ui;background:#10131a;color:#d9e0ec}a{color:#c89af0}h1,h2{color:#fff;line-height:1.25}section{border-top:1px solid #39404e;margin-top:32px;padding-top:20px}li{margin:8px 0}nav{columns:3;column-width:200px}.meta{color:#a7b4c6}code{font-size:.9em}</style></head><body>
+<a href="../index.html">Plasma Packages</a><h1>PlasmaEngine 0.13.0 package changelists</h1>
+<p>Compared with each package&#x27;s latest previously approved registry release. These notes describe the published 0.13.0 artifacts; adding notes does not replace their blobs.</p><p>All packages in this release:</p><ul>
+<li>Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.</li>
+<li>Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.</li>
+<li>This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt.</li>
+</ul><nav><ul>
+<li><a href="#plasma.ai">plasma.ai 1.6.0</a></li>
+<li><a href="#plasma.amplitude">plasma.amplitude 1.4.0</a></li>
+<li><a href="#plasma.angelscript">plasma.angelscript 1.4.0</a></li>
+<li><a href="#plasma.audio">plasma.audio 2.3.0</a></li>
+<li><a href="#plasma.cameras">plasma.cameras 1.2.0</a></li>
+<li><a href="#plasma.csharp">plasma.csharp 1.5.0</a></li>
+<li><a href="#plasma.diversion">plasma.diversion 0.4.0</a></li>
+<li><a href="#plasma.eos">plasma.eos 1.3.0</a></li>
+<li><a href="#plasma.fluid">plasma.fluid 0.5.0</a></li>
+<li><a href="#plasma.fmod">plasma.fmod 1.4.0</a></li>
+<li><a href="#plasma.fps">plasma.fps 1.1.0</a></li>
+<li><a href="#plasma.fsr">plasma.fsr 1.1.0</a></li>
+<li><a href="#plasma.gamecomponents">plasma.gamecomponents 2.2.0</a></li>
+<li><a href="#plasma.gameui">plasma.gameui 1.6.0</a></li>
+<li><a href="#plasma.jolt">plasma.jolt 1.4.0</a></li>
+<li><a href="#plasma.kraut">plasma.kraut 1.6.0</a></li>
+<li><a href="#plasma.materialx">plasma.materialx 0.4.0</a></li>
+<li><a href="#plasma.mcp">plasma.mcp 1.4.0</a></li>
+<li><a href="#plasma.modeling">plasma.modeling 0.4.0</a></li>
+<li><a href="#plasma.networking">plasma.networking 1.5.0</a></li>
+<li><a href="#plasma.openxr">plasma.openxr 1.4.0</a></li>
+<li><a href="#plasma.particles">plasma.particles 1.11.0</a></li>
+<li><a href="#plasma.procgen">plasma.procgen 1.4.0</a></li>
+<li><a href="#plasma.renderdoc">plasma.renderdoc 1.4.0</a></li>
+<li><a href="#plasma.rmlui">plasma.rmlui 1.4.0</a></li>
+<li><a href="#plasma.sequencer">plasma.sequencer 0.4.0</a></li>
+<li><a href="#plasma.steam">plasma.steam 1.3.0</a></li>
+<li><a href="#plasma.terrain">plasma.terrain 1.5.0</a></li>
+<li><a href="#plasma.usd">plasma.usd 0.5.0</a></li>
+<li><a href="#plasma.vegetation">plasma.vegetation 0.5.0</a></li>
+<li><a href="#plasma.visualscript">plasma.visualscript 1.5.0</a></li>
+<li><a href="#plasma.water">plasma.water 2.1.0</a></li>
+<li><a href="#plasma.xboxcontroller">plasma.xboxcontroller 1.4.0</a></li>
+<li><a href="#plasma.xess">plasma.xess 1.1.0</a></li>
+<li><a href="#plasma.xrtoolkit">plasma.xrtoolkit 1.1.0</a></li>
+</ul></nav>
+<section id="plasma.ai"><h2>plasma.ai 1.6.0</h2><p class="meta">Previous: 1.5.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.amplitude"><h2>plasma.amplitude 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.angelscript"><h2>plasma.angelscript 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.audio"><h2>plasma.audio 2.3.0</h2><p class="meta">Previous: 2.2.2</p><ul>
+<li>Audio Graph: 49 node types, subgraphs, samples and audition in the editor.</li>
+<li>HRTF spatialiser and headphone mode: FFT partitioned convolver, the built-in SADIE II KEMAR set, a parametric head while no measured set is loaded, near-field cues, profiles, a profiler and a script API.</li>
+<li>HRTF Set asset: imports SOFA files in the editor and bakes them like the built-in set, with direction and response previews.</li>
+<li>Spatial mode per audio event: Auto, Always HRTF or Panned only.</li>
+<li>Event Doppler and sound cones with an outer low pass on both spatial paths.</li>
+<li>Audio Event Fade In and Fade Out in milliseconds, with frame-exact stop fades.</li>
+<li>Headphone mode is level-matched to speaker panning and never louder, with a -1 dBFS safety limiter.</li>
+<li>Headphone detection on macOS and Linux.</li>
+<li>HRTF demo sample: seven sources around the listener, with H to switch between HRTF and panning.</li>
+</ul></section>
+<section id="plasma.cameras"><h2>plasma.cameras 1.2.0</h2><p class="meta">Previous: 1.1.2</p><ul>
+<li>Camera modifiers build in separate translation units, so unity builds compile.</li>
+</ul></section>
+<section id="plasma.csharp"><h2>plasma.csharp 1.5.0</h2><p class="meta">Previous: 1.4.2</p><ul>
+<li>C# compiles without a .NET SDK: a bundled, pinned Roslyn compiler with .NET reference assemblies and vendored NuGet packages. Editor builds use an installed SDK first, release builds always use the bundled compiler, and every build logs the compiler path.</li>
+<li>Generation shadow copies are per process and start empty, so a file left by an earlier host no longer turns every in-place update into a full reload.</li>
+</ul></section>
+<section id="plasma.diversion"><h2>plasma.diversion 0.4.0</h2><p class="meta">Previous: 0.3.2</p><ul>
+<li>Unity builds compile: the editor plugin builds without unity batches and its panels no longer share file-local names.</li>
+</ul></section>
+<section id="plasma.eos"><h2>plasma.eos 1.3.0</h2><p class="meta">Previous: 1.2.2</p><ul>
+<li>Unity builds compile: the matchmaking lobby bucket default has its own name.</li>
+</ul></section>
+<section id="plasma.fluid"><h2>plasma.fluid 0.5.0</h2><p class="meta">Previous: 0.4.2</p><ul>
+<li>Fluid volumes read the global rain from the weather world module, as the weather component no longer has a rain value.</li>
+</ul></section>
+<section id="plasma.fmod"><h2>plasma.fmod 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Unity builds compile: the resource loader event path helper has its own name.</li>
+</ul></section>
+<section id="plasma.fps"><h2>plasma.fps 1.1.0</h2><p class="meta">Previous: 1.0.0</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.fsr"><h2>plasma.fsr 1.1.0</h2><p class="meta">Previous: 1.0.0</p><ul>
+<li>FSR Frame Generation, Ray Regeneration and Anti-Lag 2 on D3D12, for the engine&#x27;s frame generation, ray reconstruction and low-latency frameworks.</li>
+<li>Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy.</li>
+</ul></section>
+<section id="plasma.gamecomponents"><h2>plasma.gamecomponents 2.2.0</h2><p class="meta">Previous: 2.1.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.gameui"><h2>plasma.gameui 1.6.0</h2><p class="meta">Previous: 1.5.2</p><ul>
+<li>Ships the engine 0.13.0 GameUi runtime.</li>
+</ul></section>
+<section id="plasma.jolt"><h2>plasma.jolt 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Character cloth: a Cloth asset and Cloth window cook garments of an animated mesh with fabric presets and skeleton colliders, preview them live with a clip and wind, and paint the max distance, backstop and stiffness maps.</li>
+<li>Cloth runtime: a stretch limit that holds garments at their length, colliders fitted from the skin, budgets per quality tier, bone chains that stand in for a garment out of budget, and paused worlds that keep their cloth.</li>
+<li>Cloth window stress test: a timeline with clips, drag, turn and teleport tests, Fit From Skin, and handles to move and turn colliders. Create Cloth in the Animated Mesh window.</li>
+<li>Jolt cloth materials are bound in the mesh render data.</li>
+</ul></section>
+<section id="plasma.kraut"><h2>plasma.kraut 1.6.0</h2><p class="meta">Previous: 1.5.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.materialx"><h2>plasma.materialx 0.4.0</h2><p class="meta">Previous: 0.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.mcp"><h2>plasma.mcp 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>The readme says what the package does and points at the user guide.</li>
+</ul></section>
+<section id="plasma.modeling"><h2>plasma.modeling 0.4.0</h2><p class="meta">Previous: 0.3.2</p><ul>
+<li>Modeling tools move from the Modeling tab into an overlay in each view, with sections per mode, a health chip and an Esc ladder.</li>
+<li>A marking menu on Space reaches every modeling tool: a ring per mode with sub-menus, a list for the rest, and dimmed tools that cannot run.</li>
+<li>Unity builds compile: the CSG position key has its own name and the editor plugin builds without unity batches.</li>
+</ul></section>
+<section id="plasma.networking"><h2>plasma.networking 1.5.0</h2><p class="meta">Previous: 1.4.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.openxr"><h2>plasma.openxr 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.particles"><h2>plasma.particles 1.11.0</h2><p class="meta">Previous: 1.10.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.procgen"><h2>plasma.procgen 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Unity builds compile: the volume category in the task utilities has its own name.</li>
+</ul></section>
+<section id="plasma.renderdoc"><h2>plasma.renderdoc 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.rmlui"><h2>plasma.rmlui 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.sequencer"><h2>plasma.sequencer 0.4.0</h2><p class="meta">Previous: 0.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.steam"><h2>plasma.steam 1.3.0</h2><p class="meta">Previous: 1.2.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.terrain"><h2>plasma.terrain 1.5.0</h2><p class="meta">Previous: 1.4.0</p><ul>
+<li>Terrain mode in the editor: sculpt (raise, lower, smooth, flatten, noise), paint layers and cut holes in heightfields with live previews, one undo step per stroke across tiles and partition cells.</li>
+<li>Pattern and Erode brushes: built-in and image patterns, stamped or tiled with rotation and scale; thermal and seeded hydraulic erosion across tiles with a deposit layer.</li>
+<li>Terrain Brush asset (.plTerrainBrushAsset): brush presets with thumbnails, shown in a Brushes panel with keys 1 to 8, New brush and Save to asset.</li>
+<li>Terrain Layers panel along the view&#x27;s edge: add a layer from a texture, delete or lock layers, open a layer&#x27;s texture or the material, and collapse the panel to a tab.</li>
+<li>Quick-pick ring on Space for layers and brushes, with Radius, Strength and Softness sliders in its centre.</li>
+<li>Tiles tab extends a terrain: click a free slot beside it to add a tile whose heights continue the shared edges.</li>
+<li>Layers blend by height with noise-warped interpolation, and Paint and Erase fall off over at least two vertices so painted edges never step along the grid.</li>
+<li>MCP tools terrain_stroke, terrain_brushes, terrain_layers and terrain_add_tile.</li>
+<li>Terrain systems no longer race the renderer: views bind a per-frame snapshot of the published textures.</li>
+</ul></section>
+<section id="plasma.usd"><h2>plasma.usd 0.5.0</h2><p class="meta">Previous: 0.4.0</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.vegetation"><h2>plasma.vegetation 0.5.0</h2><p class="meta">Previous: 0.4.2</p><ul>
+<li>The toolbar holds only the paint tool; Fill stays in the Scene menu and the Vegetation panel, and the panel uses the vegetation type icon.</li>
+</ul></section>
+<section id="plasma.visualscript"><h2>plasma.visualscript 1.5.0</h2><p class="meta">Previous: 1.4.2</p><ul>
+<li>Dragging a wire onto empty canvas ranks the node palette by the script data type of the wire.</li>
+</ul></section>
+<section id="plasma.water"><h2>plasma.water 2.1.0</h2><p class="meta">Previous: 2.0.1</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.xboxcontroller"><h2>plasma.xboxcontroller 1.4.0</h2><p class="meta">Previous: 1.3.2</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+<section id="plasma.xess"><h2>plasma.xess 1.1.0</h2><p class="meta">Previous: 1.0.0</p><ul>
+<li>XeSS 3 Frame Generation and Xe Low Latency on D3D12, for the engine&#x27;s frame generation and low-latency frameworks.</li>
+<li>Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy.</li>
+<li>The plugin builds as one unity file.</li>
+</ul></section>
+<section id="plasma.xrtoolkit"><h2>plasma.xrtoolkit 1.1.0</h2><p class="meta">Previous: 1.0.0</p><ul>
+<li>Rebuilt for engine 0.13.0; no functional changes.</li>
+</ul></section>
+</body></html>

@@ -413,6 +413,31 @@ Recast and Detour are compiled into the plugin, so there is nothing else to inst
 		Component { string %Name{"assets"} string %Sha256{"8d8e48ece0b0893b2231b15247ea4ccc14148faa751bfeac6bc01d49953deae4"} int32 %Bytes{175070} }
 		Component { string %Name{"manifest"} string %Sha256{"9b01692f69c0daed164a19870c04694d7d037c40cd4926b6698de99a704d0595"} int32 %Bytes{10944} }
 	}
+
+	Version
+	{
+		string %Version{"1.6.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"7d95a05faf9cfdf69171f4a170b66619b91a9135591de7ca2ead09dac0a36f3b"}
+		string %BannerSha{"80b3ccbe902f351c20d3efd03af43ce416a0d0e7d7ced05001fb04007a27b93c"}
+		string %Changelog{"plasma.ai 1.6.0 (previous: 1.5.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"manifest"} string %Sha256{"349b1af1e1f0a93e914d4035a9bb0dcfa3f34a3d65514a9bb5cf84461c651a47"} int32 %Bytes{10949} }
+		Component { string %Name{"icon"} string %Sha256{"7d95a05faf9cfdf69171f4a170b66619b91a9135591de7ca2ead09dac0a36f3b"} int32 %Bytes{32881} }
+		Component { string %Name{"banner"} string %Sha256{"80b3ccbe902f351c20d3efd03af43ce416a0d0e7d7ced05001fb04007a27b93c"} int32 %Bytes{35926} }
+		Component { string %Name{"tool"} string %Sha256{"88d9ef2238caa984d5dd91a2c1029bd3e569d7a822f4abdda2b4121ed85f4463"} int32 %Bytes{15611} }
+		Component { string %Name{"assets"} string %Sha256{"8d8e48ece0b0893b2231b15247ea4ccc14148faa751bfeac6bc01d49953deae4"} int32 %Bytes{175070} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"d633955ff676d8ee27a79ca69a5c35c264400903b62aa9d9ec81a3c13197e980"} int32 %Bytes{486701} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"e80c65622331acd8b0d149c698029d849f04b937f4c2cc6714f98a27c95ae76a"} int32 %Bytes{1489368} }
+		Component { string %Name{"editor-win64"} string %Sha256{"eddd20e051a518ccebae975d42d42423953666eab6f46a49d3178a73ff26d87b"} int32 %Bytes{1191312} }
+	}
 }
 
 Package
@@ -766,6 +791,31 @@ Plays sound through the engine's audio system, so it replaces rather than accomp
 		Component { string %Name{"editor-win64"} string %Sha256{"e39ff04dc0029e533db20a253470366e9e11e61bfb84f47d1125bfd73b1d5a27"} int32 %Bytes{130979} }
 		Component { string %Name{"manifest"} string %Sha256{"fbbd060e3344705d080ba066edb822eb5fcc6fe581f28a4e826eb8088517543c"} int32 %Bytes{4238} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"6ca1117736fc23b050900ebce3ada900ae081a52ed9a0e119325dbd28615aeb5"}
+		string %BannerSha{"a67bcf4e88b1ac6497690994ef85f9226cdef0c8e8efaefe68ba0041392a2456"}
+		string %Changelog{"plasma.amplitude 1.4.0 (previous: 1.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"sdk-win64"} string %Sha256{"025aa0aea6c841c6436b6d8831fce95b542a77f05cc1e888c4d91bb1ac47ab4b"} int32 %Bytes{39405} }
+		Component { string %Name{"editor-win64"} string %Sha256{"5e07b572bd2071d357470ecbd821e7658c9269fded9a082cad232d42941b49ad"} int32 %Bytes{130986} }
+		Component { string %Name{"assets"} string %Sha256{"661e62b11e0234809852347ad5c77e6060c2c2cf515db880983973df693e0ffe"} int32 %Bytes{73089} }
+		Component { string %Name{"manifest"} string %Sha256{"6c08645d13ec76c9359cedd3ea2215dbb6f3b00b750e3adfbae1c50d0e7c0a91"} int32 %Bytes{4239} }
+		Component { string %Name{"icon"} string %Sha256{"6ca1117736fc23b050900ebce3ada900ae081a52ed9a0e119325dbd28615aeb5"} int32 %Bytes{27119} }
+		Component { string %Name{"banner"} string %Sha256{"a67bcf4e88b1ac6497690994ef85f9226cdef0c8e8efaefe68ba0041392a2456"} int32 %Bytes{45155} }
+		Component { string %Name{"tool"} string %Sha256{"d0467c4bde0bd093fb18f53914158c10675bef57ab823803ea48e04d633e252e"} int32 %Bytes{172464} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"e8b03a40ae001906320da532fbb98ea6d0bc2c27d7d088f08173876980cc5973"} int32 %Bytes{2091682} }
+	}
 }
 
 Package
@@ -1108,6 +1158,31 @@ The AngelScript library is compiled into the plugin, so there is nothing else to
 		Component { string %Name{"runtime-win64"} string %Sha256{"b7cd1cef220f300e1ea3773c1ae0c5dda23f71ffcc18cf7f5768402372067e39"} int32 %Bytes{885438} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"bcdd9c227daab5419a4d88ea842f0b1e02f39ec49f53df6f3c9b267d45f1a3b2"} int32 %Bytes{56620} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"35d56c739f2722607cbb3aa730cc162a293be9e738d47d19f6e1bb71f8c31172"}
+		string %BannerSha{"241f5e7550ee1d3bb6647da90dd91b899f8d39e3b217e7604a912853c4681c25"}
+		string %Changelog{"plasma.angelscript 1.4.0 (previous: 1.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"banner"} string %Sha256{"241f5e7550ee1d3bb6647da90dd91b899f8d39e3b217e7604a912853c4681c25"} int32 %Bytes{51731} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"325f376a11d9c9917b11368c7df57f9dc2d3f077990bebd5f07ca028bdef211c"} int32 %Bytes{885426} }
+		Component { string %Name{"icon"} string %Sha256{"35d56c739f2722607cbb3aa730cc162a293be9e738d47d19f6e1bb71f8c31172"} int32 %Bytes{27329} }
+		Component { string %Name{"editor-win64"} string %Sha256{"44fec33761b441a86e1dfc9a121a521ee34e060b3b8cec1f2d13224bb404349e"} int32 %Bytes{1341564} }
+		Component { string %Name{"tool"} string %Sha256{"9f500d98f03ad28801ff7e377e6e361d89ab0a1c8c29d6265637614e686aec7a"} int32 %Bytes{6240} }
+		Component { string %Name{"manifest"} string %Sha256{"b50f1d540a7b8695d2c6b050d45d382120265e705d09206d21b2550d76a4e108"} int32 %Bytes{3489} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"bcdd9c227daab5419a4d88ea842f0b1e02f39ec49f53df6f3c9b267d45f1a3b2"} int32 %Bytes{56620} }
+	}
 }
 
 Package
@@ -1276,6 +1351,39 @@ Package
 		Component { string %Name{"banner"} string %Sha256{"d86c8f11eba56c4f3df7084557e4a3a336f0be6ad7567ec5af5bfd5220b476ec"} int32 %Bytes{46009} }
 		Component { string %Name{"assets"} string %Sha256{"dcea912d0a84116d26491a766cd8962c5d7728e5680584f5594d368bd19b3f43"} int32 %Bytes{38963} }
 	}
+
+	Version
+	{
+		string %Version{"2.3.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"156397f6c4b1fa9daf3e864645b85741ddc15a44cada8d79d349366bdaa0ff6c"}
+		string %BannerSha{"d86c8f11eba56c4f3df7084557e4a3a336f0be6ad7567ec5af5bfd5220b476ec"}
+		string %Changelog{"plasma.audio 2.3.0 (previous: 2.2.2)
+
+- Audio Graph: 49 node types, subgraphs, samples and audition in the editor.
+- HRTF spatialiser and headphone mode: FFT partitioned convolver, the built-in SADIE II KEMAR set, a parametric head while no measured set is loaded, near-field cues, profiles, a profiler and a script API.
+- HRTF Set asset: imports SOFA files in the editor and bakes them like the built-in set, with direction and response previews.
+- Spatial mode per audio event: Auto, Always HRTF or Panned only.
+- Event Doppler and sound cones with an outer low pass on both spatial paths.
+- Audio Event Fade In and Fade Out in milliseconds, with frame-exact stop fades.
+- Headphone mode is level-matched to speaker panning and never louder, with a -1 dBFS safety limiter.
+- Headphone detection on macOS and Linux.
+- HRTF demo sample: seven sources around the listener, with H to switch between HRTF and panning.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"icon"} string %Sha256{"156397f6c4b1fa9daf3e864645b85741ddc15a44cada8d79d349366bdaa0ff6c"} int32 %Bytes{35720} }
+		Component { string %Name{"manifest"} string %Sha256{"23525de2510ac2b89a073bb63f7f8f6b2828a81d128cc4523487bdc560716548"} int32 %Bytes{13050} }
+		Component { string %Name{"assets"} string %Sha256{"458c598b7243b6f1dbd8bd0bad8a59b9d4ff33181fac2c87715356d30416fec1"} int32 %Bytes{1267818} }
+		Component { string %Name{"editor-win64"} string %Sha256{"67fb13350580f5071b8f2c2826794d5defb3c15088f01aa12c2737f05d6835e6"} int32 %Bytes{1541678} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"7859ae69e06c8cd036ba3af77f4489adf5fe4b3c7f810ddf30aa50ce8ce72085"} int32 %Bytes{1323453} }
+		Component { string %Name{"tool"} string %Sha256{"96b3e9ee2aa3306ce77a3b36bddaa20f443829c9a215e5e5d4a20a1405538fc9"} int32 %Bytes{12038} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"a0afdaa0c3e2ad10aaf40e9c37a1295ba001ca93efd3bc29e8e210b9a6577b44"} int32 %Bytes{1619882} }
+		Component { string %Name{"banner"} string %Sha256{"d86c8f11eba56c4f3df7084557e4a3a336f0be6ad7567ec5af5bfd5220b476ec"} int32 %Bytes{46009} }
+	}
 }
 
 Package
@@ -1407,6 +1515,27 @@ The third-person view, head bone and camera shake components used to ship with G
 		Component { string %Name{"manifest"} string %Sha256{"4d96c49bdf398644626b677a1ea5576e02fab0292ed797f677d54834bf649ec0"} int32 %Bytes{5260} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"65a48b604f2374e53cb74c8de57f2afab4f153bf961cb133bee4b26027bf1fa1"} int32 %Bytes{87158} }
 		Component { string %Name{"assets"} string %Sha256{"884f8dba012cc240d963014829faea0d8c38408f2ce5e9f26208ab8497c8e22e"} int32 %Bytes{108955} }
+		Component { string %Name{"tool"} string %Sha256{"e59d4ebabe27457c084b471541981f71c976a5f24c23737e0158ec71db7f4516"} int32 %Bytes{7841} }
+	}
+
+	Version
+	{
+		string %Version{"1.2.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %Changelog{"plasma.cameras 1.2.0 (previous: 1.1.2)
+
+- Camera modifiers build in separate translation units, so unity builds compile.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"manifest"} string %Sha256{"429cada83846bc4318044ab3052ef7cc2c9ddb93e5c477b389a77f5542846c7b"} int32 %Bytes{5258} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"65a48b604f2374e53cb74c8de57f2afab4f153bf961cb133bee4b26027bf1fa1"} int32 %Bytes{87158} }
+		Component { string %Name{"assets"} string %Sha256{"884f8dba012cc240d963014829faea0d8c38408f2ce5e9f26208ab8497c8e22e"} int32 %Bytes{108955} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"9ccf51f2376df6d7766da48670b86c73bdc18a2effe37199734adb78ac372a25"} int32 %Bytes{380583} }
+		Component { string %Name{"editor-win64"} string %Sha256{"b5e48047c25053f57057a2928368fdbf93e9009bbf1765d0b6fc98e35489b3b8"} int32 %Bytes{25410} }
 		Component { string %Name{"tool"} string %Sha256{"e59d4ebabe27457c084b471541981f71c976a5f24c23737e0158ec71db7f4516"} int32 %Bytes{7841} }
 	}
 }
@@ -1789,6 +1918,32 @@ The .NET runtime itself is an optional component. Install it and the package is 
 		Component { string %Name{"banner"} string %Sha256{"9483edf25d160c3cebf49fa17e17057d980529041456ae0489fdd02f71f17fa4"} int32 %Bytes{50064} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"cc0d325553ce72deb95d4f4be3bfe29f74149c87e25bc8bec36f5e833a190be4"} int32 %Bytes{505068} }
 	}
+
+	Version
+	{
+		string %Version{"1.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"344a9d430c0f6f573b55e7c311516ea3a40ada6bb6ed8ca30ce486b7984429e7"}
+		string %BannerSha{"9483edf25d160c3cebf49fa17e17057d980529041456ae0489fdd02f71f17fa4"}
+		string %Changelog{"plasma.csharp 1.5.0 (previous: 1.4.2)
+
+- C# compiles without a .NET SDK: a bundled, pinned Roslyn compiler with .NET reference assemblies and vendored NuGet packages. Editor builds use an installed SDK first, release builds always use the bundled compiler, and every build logs the compiler path.
+- Generation shadow copies are per process and start empty, so a file left by an earlier host no longer turns every in-place update into a full reload.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"assets"} string %Sha256{"06a9c153de97365c119d18c8ac164a9802f43d78ec5c5593c845742761724231"} int32 %Bytes{518} }
+		Component { string %Name{"icon"} string %Sha256{"344a9d430c0f6f573b55e7c311516ea3a40ada6bb6ed8ca30ce486b7984429e7"} int32 %Bytes{33353} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"41d8e2e03e7f076a4daa245aebfaa79d471fa43fc6bd55208208b358bc361963"} int32 %Bytes{502763} }
+		Component { string %Name{"tool"} string %Sha256{"72989ef53ff4bdae5275c2e62932af1f3366026ac88716d94cbd0916aa4d1581"} int32 %Bytes{36835802} bool %Optional{true} string %Label{"Bundled .NET 10 runtime (77 MB)"} }
+		Component { string %Name{"editor-win64"} string %Sha256{"79c781ba64817dbef3e05b042ab64c96628353c9dbef863f534d257a0fe5f1a9"} int32 %Bytes{442945} }
+		Component { string %Name{"banner"} string %Sha256{"9483edf25d160c3cebf49fa17e17057d980529041456ae0489fdd02f71f17fa4"} int32 %Bytes{50064} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"c88827866e72705abec44f4fe79f599d8d8dfdddf21fa0d36903216f5333a829"} int32 %Bytes{46612} }
+		Component { string %Name{"manifest"} string %Sha256{"c94654dfd158e8a89e574a3de346971619f4b5eaf6e9f31393a67714f2de2ec9"} int32 %Bytes{13350} }
+	}
 }
 
 Package
@@ -1926,6 +2081,25 @@ Package
 		Component { string %Name{"sdk-win64"} string %Sha256{"4280dba36330406677eb928401671806eab64ca184a270443dcc170a00f3d699"} int32 %Bytes{33718} }
 		Component { string %Name{"localization"} string %Sha256{"5ddfddb7790286f11a334c425165697c3fc14c7a411ee3d08ce0e5f67f52e69e"} int32 %Bytes{468} }
 		Component { string %Name{"editor-win64"} string %Sha256{"d9680b04c9163bedffa617596c7bca0185a0e90348b595c256d05d9413697b46"} int32 %Bytes{563119} }
+	}
+
+	Version
+	{
+		string %Version{"0.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %Changelog{"plasma.diversion 0.4.0 (previous: 0.3.2)
+
+- Unity builds compile: the editor plugin builds without unity batches and its panels no longer share file-local names.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"editor-win64"} string %Sha256{"4258ce0c3ab55106c3effb211da93b2819823f00b0cec863f346e2a5ee931306"} int32 %Bytes{563141} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"4280dba36330406677eb928401671806eab64ca184a270443dcc170a00f3d699"} int32 %Bytes{33718} }
+		Component { string %Name{"localization"} string %Sha256{"5ddfddb7790286f11a334c425165697c3fc14c7a411ee3d08ce0e5f67f52e69e"} int32 %Bytes{468} }
+		Component { string %Name{"manifest"} string %Sha256{"6ffe63934bd41dd988fbced00f9643da1cb1eb42dffa16ac4426a9ed382b5262"} int32 %Bytes{2790} }
 	}
 }
 
@@ -2166,6 +2340,28 @@ Product, sandbox, deployment and client ids come from the 'eos' block of Runtime
 		Component { string %Name{"runtime-win64"} string %Sha256{"b1a466defe2a5ade055a126dfccf8e04d01a9ceac1a027a899bf9ff4f040e30b"} int32 %Bytes{183586} }
 		Component { string %Name{"manifest"} string %Sha256{"fc3b2b4158d2194dc4bcdcdce89d3d11b864590524044d05b2143bd7b20a684b"} int32 %Bytes{2876} }
 	}
+
+	Version
+	{
+		string %Version{"1.3.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"873f6bcc94c573cd26c35ba60482cd51190525648b49001e0a2b0cc3b268b13e"}
+		string %BannerSha{"2d59e76c63eac5a4b86c156226e6baae1b9b04d9db99ff1bc7fd4fa5ccbde74f"}
+		string %Changelog{"plasma.eos 1.3.0 (previous: 1.2.2)
+
+- Unity builds compile: the matchmaking lobby bucket default has its own name.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"banner"} string %Sha256{"2d59e76c63eac5a4b86c156226e6baae1b9b04d9db99ff1bc7fd4fa5ccbde74f"} int32 %Bytes{45582} }
+		Component { string %Name{"manifest"} string %Sha256{"6bfdf2110fa9c79450630cd17d73d5d3b164b11b3e1aedafaddf30136853c9c4"} int32 %Bytes{2875} }
+		Component { string %Name{"icon"} string %Sha256{"873f6bcc94c573cd26c35ba60482cd51190525648b49001e0a2b0cc3b268b13e"} int32 %Bytes{25298} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"9a695a7b1999071da2f577107800837dfd0b4b7b07970c40e990b0192af241a4"} int32 %Bytes{21449} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"dfdd4c5793b7526e3ec7a5fc40c08a8d314c14298c6c8013abc7762f8068d352"} int32 %Bytes{183587} }
+	}
 }
 
 Package
@@ -2340,6 +2536,30 @@ Package
 		Component { string %Name{"runtime-win64"} string %Sha256{"6a848e6c8b05f2efda9167c1f2b263897ff60604f93e19e80934d4e89eeff183"} int32 %Bytes{322357} }
 		Component { string %Name{"banner"} string %Sha256{"74452ad80df4ddc77281f340920c215c6ad9734bc471b21670c540a90dc17b90"} int32 %Bytes{43532} }
 		Component { string %Name{"manifest"} string %Sha256{"b9c75e1d35f4ac0907df610e63263b3d045358a10794b4098b25b6a515760613"} int32 %Bytes{3976} }
+		Component { string %Name{"icon"} string %Sha256{"ee4b45fe3a64b4a8776ba924e91a9e2e767eff216f7dff00a655c7e7cce3bce4"} int32 %Bytes{37177} }
+	}
+
+	Version
+	{
+		string %Version{"0.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"ee4b45fe3a64b4a8776ba924e91a9e2e767eff216f7dff00a655c7e7cce3bce4"}
+		string %BannerSha{"74452ad80df4ddc77281f340920c215c6ad9734bc471b21670c540a90dc17b90"}
+		string %Changelog{"plasma.fluid 0.5.0 (previous: 0.4.2)
+
+- Fluid volumes read the global rain from the weather world module, as the weather component no longer has a rain value.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"assets"} string %Sha256{"2b92fa6da361153b465aea4f1b76997547942df0089c855fa3be7aa4a9f55910"} int32 %Bytes{53499} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"42f22632a17159ee4b45667be57d0e80b26ffc23c124621f94e6ab87c7445ff8"} int32 %Bytes{45737} }
+		Component { string %Name{"manifest"} string %Sha256{"67a9c83c755d1d066b4af87e05bc6bdbf07d7a805f4c6bcdfea415100f118eb5"} int32 %Bytes{3975} }
+		Component { string %Name{"banner"} string %Sha256{"74452ad80df4ddc77281f340920c215c6ad9734bc471b21670c540a90dc17b90"} int32 %Bytes{43532} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"758f00014162305dcbb5975ea6e81b0b0c44101bc56da19ee5e2d6a9b81970ed"} int32 %Bytes{319229} }
 		Component { string %Name{"icon"} string %Sha256{"ee4b45fe3a64b4a8776ba924e91a9e2e767eff216f7dff00a655c7e7cce3bce4"} int32 %Bytes{37177} }
 	}
 }
@@ -2695,6 +2915,31 @@ Building against a different FMOD version is supported: set FMOD_SDK_PATH to you
 		Component { string %Name{"runtime-win64"} string %Sha256{"c3c0a362e43cbbd6d1222dd286b681192bc2e72dac1637472bc5df1c5b351b80"} int32 %Bytes{192865} }
 		Component { string %Name{"assets"} string %Sha256{"f6d4a61f5bcdfc9fd5f0bee3d317dcb9c154af567a4e16ff6b1a09f7e3e2f6a1"} int32 %Bytes{38523} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"43a41e71af71cb85dcf42a136c8990addc1be2a690f6307a572fc608024abf86"}
+		string %BannerSha{"1e0a3343f0426a6a837e6c45ee2c2f987bc10308c17917d01fed42c94470e5e0"}
+		string %Changelog{"plasma.fmod 1.4.0 (previous: 1.3.2)
+
+- Unity builds compile: the resource loader event path helper has its own name.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"sdk-win64"} string %Sha256{"041b3e83c007e89fc64eb7ea4e0ee706b8c17a48bc67e877922749151b488c9b"} int32 %Bytes{45964} }
+		Component { string %Name{"banner"} string %Sha256{"1e0a3343f0426a6a837e6c45ee2c2f987bc10308c17917d01fed42c94470e5e0"} int32 %Bytes{41974} }
+		Component { string %Name{"icon"} string %Sha256{"43a41e71af71cb85dcf42a136c8990addc1be2a690f6307a572fc608024abf86"} int32 %Bytes{26999} }
+		Component { string %Name{"tool"} string %Sha256{"51e35e2c899c0f2a673153d580c1b82214633fc234753f2162439ae0220f2982"} int32 %Bytes{6388} }
+		Component { string %Name{"manifest"} string %Sha256{"b59f96ff57a8a58f65d1c0da0f674424e70f52ef5eb5dac0761ec96f24b36cb4"} int32 %Bytes{4537} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"c73a00d1dae3c6653ce2ba508aaf54513e49857751f704685b07efc39ea00a48"} int32 %Bytes{192895} }
+		Component { string %Name{"editor-win64"} string %Sha256{"d95f8baec6ca0db2b7bcc5e8e63032c9874469e645a9fb646b85e4551ca30c8d"} int32 %Bytes{173272} }
+		Component { string %Name{"assets"} string %Sha256{"f6d4a61f5bcdfc9fd5f0bee3d317dcb9c154af567a4e16ff6b1a09f7e3e2f6a1"} int32 %Bytes{38523} }
+	}
 }
 
 Package
@@ -2739,6 +2984,33 @@ Built on the engine's packages rather than beside them: Jolt Physics (character,
 		Component { string %Name{"runtime-win64"} string %Sha256{"d97cdd92aa22070a45ebb5c229aae52327ec5f99d9ce6fb15a55b5334149616b"} int32 %Bytes{1229349} }
 		Component { string %Name{"tool"} string %Sha256{"fa944163e895d87a2b1ad7806fa8268730d0c05b579afd404c55e715d397cae0"} int32 %Bytes{10624} }
 	}
+
+	Version
+	{
+		string %Version{"1.1.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %Changelog{"plasma.fps 1.1.0 (previous: 1.0.0)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.ai"} string %Range{"^1.5"} }
+		Requires { string %Id{"plasma.cameras"} string %Range{"^1.0"} }
+		Requires { string %Id{"plasma.gameui"} string %Range{"^1.5"} }
+		Requires { string %Id{"plasma.jolt"} string %Range{"^1.0"} }
+		Requires { string %Id{"plasma.particles"} string %Range{"^1.10"} }
+		Component { string %Name{"manifest"} string %Sha256{"17c406bbd9f21b414b9537fc755a8a49283c7ea057367f4e9dbf927f3f4bddaf"} int32 %Bytes{8726} }
+		Component { string %Name{"localization"} string %Sha256{"1b7a14746f6386f4b8e73b0506f9606ab434a1f36532f85a2c00d6fbedea9777"} int32 %Bytes{577} }
+		Component { string %Name{"editor-win64"} string %Sha256{"24e1a6b6f700bfb4c5048c51920b97ea6fa8f01962f0f8ff56a740db39962c10"} int32 %Bytes{614042} }
+		Component { string %Name{"assets"} string %Sha256{"377d9a9924ca58e122ee09dd9a275e417106316689a82e86020c16489ad11553"} int32 %Bytes{110429} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"be8a11e79b53ad2a22af5f40cc632f908992085422bd04bdb0c16ce4db2a4a9c"} int32 %Bytes{266063} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"f41d5fc8048b04737ecc7ed55e358bda3b088b0eee5df83ae89f963c789fe26e"} int32 %Bytes{1228440} }
+		Component { string %Name{"tool"} string %Sha256{"fa944163e895d87a2b1ad7806fa8268730d0c05b579afd404c55e715d397cae0"} int32 %Bytes{10624} }
+	}
 }
 
 Package
@@ -2771,6 +3043,28 @@ Package
 		Component { string %Name{"icon"} string %Sha256{"7dddd759951358c1fec700bfe6aaaf3290c30b81ca5c15e9472444dc87d55328"} int32 %Bytes{4029} }
 		Component { string %Name{"banner"} string %Sha256{"94d8816ffefe7611d14dbe05caa12cdee48a24103e0549160feb7ffd07a5f8e2"} int32 %Bytes{15721} }
 		Component { string %Name{"manifest"} string %Sha256{"d3266547c679e5f0fd15eea0a7f575dc2fd8518d21811a0999751beda40f08c9"} int32 %Bytes{2135} }
+	}
+
+	Version
+	{
+		string %Version{"1.1.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"7dddd759951358c1fec700bfe6aaaf3290c30b81ca5c15e9472444dc87d55328"}
+		string %BannerSha{"94d8816ffefe7611d14dbe05caa12cdee48a24103e0549160feb7ffd07a5f8e2"}
+		string %Changelog{"plasma.fsr 1.1.0 (previous: 1.0.0)
+
+- FSR Frame Generation, Ray Regeneration and Anti-Lag 2 on D3D12, for the engine's frame generation, ray reconstruction and low-latency frameworks.
+- Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"icon"} string %Sha256{"7dddd759951358c1fec700bfe6aaaf3290c30b81ca5c15e9472444dc87d55328"} int32 %Bytes{4029} }
+		Component { string %Name{"banner"} string %Sha256{"94d8816ffefe7611d14dbe05caa12cdee48a24103e0549160feb7ffd07a5f8e2"} int32 %Bytes{15721} }
+		Component { string %Name{"manifest"} string %Sha256{"ace4d7d3221cc94b53de6bf1284497db969dddc91139aef3b08870b222be1846"} int32 %Bytes{2531} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"faa2c0aef855b63df2074cc6a44d46f2f171c4fe60483277a7cba77d1be9f1be"} int32 %Bytes{92878348} }
 	}
 }
 
@@ -3109,6 +3403,30 @@ FreeType ships with the package under the FreeType License; plTextMeshComponent 
 		Component { string %Name{"runtime-win64"} string %Sha256{"dea06dff2b5c5197b426006c631965fd2aa96d7d4771d3af67f05f988eeefbbd"} int32 %Bytes{765782} }
 		Component { string %Name{"icon"} string %Sha256{"ef44d8b55108540de93047b182202e5468d3bc5e3f586a2ba8a0f04a1924fed5"} int32 %Bytes{31881} }
 		Component { string %Name{"manifest"} string %Sha256{"f3d5c6c03e9409ec211c0078922a61120d21c249316173b3a8becbffa109db11"} int32 %Bytes{3691} }
+	}
+
+	Version
+	{
+		string %Version{"2.2.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"ef44d8b55108540de93047b182202e5468d3bc5e3f586a2ba8a0f04a1924fed5"}
+		string %BannerSha{"c8c8924f167c95e1e7a2b4cff4f468c3935d5da13fc337b0826d0577958ed55b"}
+		string %Changelog{"plasma.gamecomponents 2.2.0 (previous: 2.1.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.cameras"} string %Range{"^1.0"} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"86ee641f888a6ed7ae967e8adcf690a410ff16c428068bc21f96e12c46628d64"} int32 %Bytes{765965} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"8a598f49fc83c214da9ed15aba2ab6fee77bd632ee491af5c9fcd13bc1412851"} int32 %Bytes{55663} }
+		Component { string %Name{"assets"} string %Sha256{"bf9947c0f2dfdb1d8b0ef432e0c3c1a551e418e522694b639b08676327e6025f"} int32 %Bytes{61207} }
+		Component { string %Name{"banner"} string %Sha256{"c8c8924f167c95e1e7a2b4cff4f468c3935d5da13fc337b0826d0577958ed55b"} int32 %Bytes{45660} }
+		Component { string %Name{"icon"} string %Sha256{"ef44d8b55108540de93047b182202e5468d3bc5e3f586a2ba8a0f04a1924fed5"} int32 %Bytes{31881} }
+		Component { string %Name{"manifest"} string %Sha256{"fac4a45ccfe95dd13eac356b9e720cd0a8604c8f3face876a4821d9f14bc21f5"} int32 %Bytes{3687} }
 	}
 }
 
@@ -3488,6 +3806,31 @@ FreeType ships with the package under the FreeType License; the font asset uses 
 		Component { string %Name{"banner"} string %Sha256{"bc66d13063f5ecdad7a52b57ff91a8964faacad7893d36305a9f04ef29332c01"} int32 %Bytes{34704} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"c80e2661e7d26af5848636d774cce00caf23f83ffa7d50185df8a6b421d5a388"} int32 %Bytes{1370353} }
 	}
+
+	Version
+	{
+		string %Version{"1.6.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"8717967488f23bd840f0632ed2e6fc993f09f92b8861c2f9abf353f398f89a50"}
+		string %BannerSha{"bc66d13063f5ecdad7a52b57ff91a8964faacad7893d36305a9f04ef29332c01"}
+		string %Changelog{"plasma.gameui 1.6.0 (previous: 1.5.2)
+
+- Ships the engine 0.13.0 GameUi runtime.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"editor-win64"} string %Sha256{"2f3de0a7ac9e47651727c1d1dc0c2399ebf5f1a6905b713ad1d8b82cb04066d9"} int32 %Bytes{1030045} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"44045be624163d02fe86181bef0ce089080b1ff2fd3da9e9bfd9a31328160ecb"} int32 %Bytes{111953} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"78c340d18a335feb32dd7ac428aa4f742aa429af91b1f862c0aa7173630ae125"} int32 %Bytes{1369245} }
+		Component { string %Name{"icon"} string %Sha256{"8717967488f23bd840f0632ed2e6fc993f09f92b8861c2f9abf353f398f89a50"} int32 %Bytes{20584} }
+		Component { string %Name{"tool"} string %Sha256{"bb779a46824b57d11655d693ffbb7a54696833e0de69cf33a214ff561ecff47d"} int32 %Bytes{12245} }
+		Component { string %Name{"banner"} string %Sha256{"bc66d13063f5ecdad7a52b57ff91a8964faacad7893d36305a9f04ef29332c01"} int32 %Bytes{34704} }
+		Component { string %Name{"manifest"} string %Sha256{"d22b19468a627e51fe4fa6e62341d0f1f43f22a376b62e5c483d5ed875bb4ada"} int32 %Bytes{6094} }
+	}
 }
 
 Package
@@ -3865,6 +4208,35 @@ Jolt is compiled into the plugin, so there is nothing else to install."}
 		Component { string %Name{"icon"} string %Sha256{"e62068e93acbed9bb8ed3bcce19cc77fc3e286d325c3a63510725b265f8f3443"} int32 %Bytes{132842} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"f837b1e019ab30eff33dd76777e3c09bc970112c5c951de93a9ceff1ce76c93f"} int32 %Bytes{1645946} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"e62068e93acbed9bb8ed3bcce19cc77fc3e286d325c3a63510725b265f8f3443"}
+		string %BannerSha{"76d8c57e489527cf8cf3e2bea5129a2d5b643ca50896b8c4135caf50afa26dc9"}
+		string %Changelog{"plasma.jolt 1.4.0 (previous: 1.3.2)
+
+- Character cloth: a Cloth asset and Cloth window cook garments of an animated mesh with fabric presets and skeleton colliders, preview them live with a clip and wind, and paint the max distance, backstop and stiffness maps.
+- Cloth runtime: a stretch limit that holds garments at their length, colliders fitted from the skin, budgets per quality tier, bone chains that stand in for a garment out of budget, and paused worlds that keep their cloth.
+- Cloth window stress test: a timeline with clips, drag, turn and teleport tests, Fit From Skin, and handles to move and turn colliders. Create Cloth in the Animated Mesh window.
+- Jolt cloth materials are bound in the mesh render data.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"0070657142f73518c4cdb7f7131db893a97c12856033d8a6d6458b56adbdddee"} int32 %Bytes{2613206} }
+		Component { string %Name{"manifest"} string %Sha256{"0c73171ab211a3eee816964a58550a43a958f95c997aa6bd369c69522c7103ff"} int32 %Bytes{41089} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"3bd60d047313aeacf2ae9e67b6af54a1f747fb3521ed07fa9e5a0b1fa1684c79"} int32 %Bytes{1703616} }
+		Component { string %Name{"banner"} string %Sha256{"76d8c57e489527cf8cf3e2bea5129a2d5b643ca50896b8c4135caf50afa26dc9"} int32 %Bytes{60513} }
+		Component { string %Name{"tool"} string %Sha256{"8bb86f668f86e23a45ca9fda6f81e1ae40218bcc29151e24cb0bd4592ce20fb3"} int32 %Bytes{42428} }
+		Component { string %Name{"assets"} string %Sha256{"96ed10de934bf240288a8c43790e008a1c6698e5721d042e6d7f7898605d5ffb"} int32 %Bytes{322999} }
+		Component { string %Name{"editor-win64"} string %Sha256{"d5ad7e01317df677daa7240d8557fa1e584a5bbae176740a67e6fe1161c0105c"} int32 %Bytes{3622397} }
+		Component { string %Name{"icon"} string %Sha256{"e62068e93acbed9bb8ed3bcce19cc77fc3e286d325c3a63510725b265f8f3443"} int32 %Bytes{132842} }
+	}
 }
 
 Package
@@ -4236,6 +4608,33 @@ Package
 		Component { string %Name{"localization"} string %Sha256{"d251f0eaf755945b6c74b84f2b464151a7e124c5e0dcce89d3a6db9a4d26ba56"} int32 %Bytes{6443} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"e64d1877dae0f3865291959ab8137d895af1054cb7eae3b37065f3342a9e18a0"} int32 %Bytes{158011} }
 	}
+
+	Version
+	{
+		string %Version{"1.6.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"54143436ddf2443f283a7f1e501335cee9217d7323cd9895ceb68f84a3fc0d66"}
+		string %BannerSha{"7685f5a9ed4560b3fb2902872670e6b0cad8da649608fefa48af6036309949ec"}
+		string %Changelog{"plasma.kraut 1.6.0 (previous: 1.5.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"manifest"} string %Sha256{"0679ff2f18b94ae7649fa2c4956337a61c3dd7f5b20eb3f4a0feb8d57b447744"} int32 %Bytes{7922} }
+		Component { string %Name{"tool"} string %Sha256{"1f94cf575a3e7cf8a43e7ec962f02c78abfdfb5cae58a90016be81f4b3ae5658"} int32 %Bytes{8831} }
+		Component { string %Name{"editor-win64"} string %Sha256{"3511e63415faf45b989e683175c245400a3fd17f8a21bdac285749503099fe93"} int32 %Bytes{414291} }
+		Component { string %Name{"icon"} string %Sha256{"54143436ddf2443f283a7f1e501335cee9217d7323cd9895ceb68f84a3fc0d66"} int32 %Bytes{27619} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"6a333157c618cbda8876b1d485ab622e3e8a3155a16883778d05b9c69b6b7347"} int32 %Bytes{242699} }
+		Component { string %Name{"banner"} string %Sha256{"7685f5a9ed4560b3fb2902872670e6b0cad8da649608fefa48af6036309949ec"} int32 %Bytes{39648} }
+		Component { string %Name{"assets"} string %Sha256{"93e974a8f13659802cd74e07b6ddfa001d25b1c53038d8d3b42ebeb72ef77a92"} int32 %Bytes{26124} }
+		Component { string %Name{"localization"} string %Sha256{"d251f0eaf755945b6c74b84f2b464151a7e124c5e0dcce89d3a6db9a4d26ba56"} int32 %Bytes{6443} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"e64d1877dae0f3865291959ab8137d895af1054cb7eae3b37065f3342a9e18a0"} int32 %Bytes{158011} }
+	}
 }
 
 Package
@@ -4515,6 +4914,29 @@ Package
 		Component { string %Name{"sdk-win64"} string %Sha256{"8821f3634df7822813e31dca5c83428c978259fdf9aea4a83f08330d5c6a77a9"} int32 %Bytes{139890} }
 		Component { string %Name{"icon"} string %Sha256{"a7ea415a10fcf5c5a68e065708bc5558d15a0ac97b063c45a6a7692dfbd8f259"} int32 %Bytes{58064} }
 	}
+
+	Version
+	{
+		string %Version{"0.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"a7ea415a10fcf5c5a68e065708bc5558d15a0ac97b063c45a6a7692dfbd8f259"}
+		string %BannerSha{"2981d2d4669203b6e843739dd26b4b66bca2361ac72ab1b0add1539b45de1fd5"}
+		string %Changelog{"plasma.materialx 0.4.0 (previous: 0.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"banner"} string %Sha256{"2981d2d4669203b6e843739dd26b4b66bca2361ac72ab1b0add1539b45de1fd5"} int32 %Bytes{46545} }
+		Component { string %Name{"assets"} string %Sha256{"4bcccef78e9c19439168c84ee9ada42e98d81561a54217d1517c29f44dbe628a"} int32 %Bytes{240559} }
+		Component { string %Name{"editor-win64"} string %Sha256{"6bb12de61137c25a374d2b708e0c31c07a4a760313be68bc508af8b5117b8478"} int32 %Bytes{687232} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"8821f3634df7822813e31dca5c83428c978259fdf9aea4a83f08330d5c6a77a9"} int32 %Bytes{139890} }
+		Component { string %Name{"icon"} string %Sha256{"a7ea415a10fcf5c5a68e065708bc5558d15a0ac97b063c45a6a7692dfbd8f259"} int32 %Bytes{58064} }
+		Component { string %Name{"manifest"} string %Sha256{"f26cf03b3ea8b2eabc5ec448d34f641a5b34e966324c3440d26ae1c8d33a909b"} int32 %Bytes{15863} }
+	}
 }
 
 Package
@@ -4754,6 +5176,28 @@ Package
 		Component { string %Name{"icon"} string %Sha256{"ac574119043d7adbf166c5391f37c7b095e22cb5c31d8301e395601ba2cf5041"} int32 %Bytes{36689} }
 		Component { string %Name{"editor-win64"} string %Sha256{"afb40b53a5f6e77458bfb9c1c6bbff6b83a98d80a3c462f7e8455fe2f07fa161"} int32 %Bytes{344088} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"ac574119043d7adbf166c5391f37c7b095e22cb5c31d8301e395601ba2cf5041"}
+		string %BannerSha{"0a850dc0ef0554f82823c6720ce818c262a03118f0efc2a4eaaad8d210cb9260"}
+		string %Changelog{"plasma.mcp 1.4.0 (previous: 1.3.2)
+
+- The readme says what the package does and points at the user guide.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"banner"} string %Sha256{"0a850dc0ef0554f82823c6720ce818c262a03118f0efc2a4eaaad8d210cb9260"} int32 %Bytes{45132} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"19bda669986198dd841ce3829cffdc098a249b8ea9af9b358877577931e057aa"} int32 %Bytes{25266} }
+		Component { string %Name{"icon"} string %Sha256{"ac574119043d7adbf166c5391f37c7b095e22cb5c31d8301e395601ba2cf5041"} int32 %Bytes{36689} }
+		Component { string %Name{"editor-win64"} string %Sha256{"acc848b7766ce0296d2459cf31e3a198ec3cb8fff1ede01d06bf384eac350a6c"} int32 %Bytes{344078} }
+		Component { string %Name{"manifest"} string %Sha256{"d4c76d6a809f65db20babe5685731c319b2fdd886ee6e74a4bc75a7a038071b4"} int32 %Bytes{2501} }
+	}
 }
 
 Package
@@ -4944,6 +5388,33 @@ Currently P1 of the plan: blockout parity with per-face material slots. Sub-obje
 		Component { string %Name{"sdk-win64"} string %Sha256{"bf2c220f816f23ea4cdfd02aed4ab8376ecb14482aff89d2bc4c369c3e657b90"} int32 %Bytes{88466} }
 		Component { string %Name{"icon"} string %Sha256{"d45739e0408b3ecd4a6bcd7007d3befff5559cb9f25e4719a4ed7c9d143be973"} int32 %Bytes{26458} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"eedff5d15aebcd1c13d4524d4acbd61b82c5a2a3577d839aa9eb69011c077625"} int32 %Bytes{313586} }
+	}
+
+	Version
+	{
+		string %Version{"0.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"d45739e0408b3ecd4a6bcd7007d3befff5559cb9f25e4719a4ed7c9d143be973"}
+		string %BannerSha{"39f0f712ea77a605522c5804547a18f2bccde40747db036175fe1104048995c5"}
+		string %Changelog{"plasma.modeling 0.4.0 (previous: 0.3.2)
+
+- Modeling tools move from the Modeling tab into an overlay in each view, with sections per mode, a health chip and an Esc ladder.
+- A marking menu on Space reaches every modeling tool: a ring per mode with sub-menus, a list for the rest, and dimmed tools that cannot run.
+- Unity builds compile: the CSG position key has its own name and the editor plugin builds without unity batches.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"editor-win64"} string %Sha256{"08d414f9b77581792d196d24f76bb49712a5e51c8b5affa843ec8ec581359dae"} int32 %Bytes{566626} }
+		Component { string %Name{"tool"} string %Sha256{"27a6852bb82d38380291752d3b21c06a5ded4511ef32528da5b0f57c73779a52"} int32 %Bytes{45153} }
+		Component { string %Name{"assets"} string %Sha256{"28b5304ca6681f10bdf7c315980f5ed745e608a34397404db143b3a81fc0c9cd"} int32 %Bytes{28340} }
+		Component { string %Name{"manifest"} string %Sha256{"2d6f2ce203640ca702343f7836fcc52ed5ee831e4cb72e2884d54dac6a316ae0"} int32 %Bytes{9605} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"30036aba2c4e44cd6af6155e3cfd799904c05c1ed03b9c104455b49198779f24"} int32 %Bytes{92638} }
+		Component { string %Name{"banner"} string %Sha256{"39f0f712ea77a605522c5804547a18f2bccde40747db036175fe1104048995c5"} int32 %Bytes{38184} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"5449c8766ec5ac482013f60a6cd29727e564575419af307e0e4fe9ed5fecccf3"} int32 %Bytes{313678} }
+		Component { string %Name{"icon"} string %Sha256{"d45739e0408b3ecd4a6bcd7007d3befff5559cb9f25e4719a4ed7c9d143be973"} int32 %Bytes{26458} }
 	}
 }
 
@@ -5334,6 +5805,31 @@ Physics-aware, so it expects the Jolt plugin to be enabled. Jolt ships with the 
 		Component { string %Name{"manifest"} string %Sha256{"c048b48abc246e8f61cfa7a235a6b8af5662a66cf6d64597e8b7df252ed0528e"} int32 %Bytes{4864} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"d568384d89d774dfbf818ecd8974a2a90cf1af30f06036f0d4c1cc5b9ef8583c"} int32 %Bytes{150751} }
 	}
+
+	Version
+	{
+		string %Version{"1.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"9b2c4ed6f7464bb8c5332ccaac9b96c1cd646484777afd29874e6ddf92297f2e"}
+		string %BannerSha{"59a2fdc49cca6d3e147513f0081d07f503c2380e9765e5a38e077cd12bf569ec"}
+		string %Changelog{"plasma.networking 1.5.0 (previous: 1.4.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.jolt"} string %Range{"^1.0"} }
+		Component { string %Name{"tool"} string %Sha256{"0ff62a01d9324b58a752de6955b7b6a8a19c1d92a51328a22f8135b9cdc69afb"} int32 %Bytes{4020} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"284b2864c3eb46f4a7a47d8f6de5d6330e22498c8ade130c1c0048036cec12e4"} int32 %Bytes{646490} }
+		Component { string %Name{"editor-win64"} string %Sha256{"4341a30ea6cd07170a7c9571989d1cf3406375e7d2d48418519e3e0b5e6e47bd"} int32 %Bytes{55414} }
+		Component { string %Name{"banner"} string %Sha256{"59a2fdc49cca6d3e147513f0081d07f503c2380e9765e5a38e077cd12bf569ec"} int32 %Bytes{52727} }
+		Component { string %Name{"manifest"} string %Sha256{"90d75bd1b01971ebe20d5b9f17a0429269649a01fd4c64ede95d857df48486f0"} int32 %Bytes{4861} }
+		Component { string %Name{"icon"} string %Sha256{"9b2c4ed6f7464bb8c5332ccaac9b96c1cd646484777afd29874e6ddf92297f2e"} int32 %Bytes{50344} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"d568384d89d774dfbf818ecd8974a2a90cf1af30f06036f0d4c1cc5b9ef8583c"} int32 %Bytes{150751} }
+	}
 }
 
 Package
@@ -5648,6 +6144,28 @@ The OpenXR loader ships with the package. A runtime for the headset - SteamVR, O
 		Component { string %Name{"banner"} string %Sha256{"aa0a93421fff9a6cecac6ea7ce2f5f184279136d4a937ea1c2c6487b9aaf999e"} int32 %Bytes{46088} }
 		Component { string %Name{"manifest"} string %Sha256{"aafdac9c74f50d8c19a697beedfa07009b23e79fb490d5dba15a921f01d4a7b1"} int32 %Bytes{2957} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"1f62d765474b6821b2b7028f106b0001d9ac2a92c8e5031efa87113c0fb0f294"}
+		string %BannerSha{"aa0a93421fff9a6cecac6ea7ce2f5f184279136d4a937ea1c2c6487b9aaf999e"}
+		string %Changelog{"plasma.openxr 1.4.0 (previous: 1.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"sdk-win64"} string %Sha256{"04ab9f86428c57e573a966d9b9ea73ad7d04dd6c72ed11bbb86e94c3220df8a7"} int32 %Bytes{27060} }
+		Component { string %Name{"icon"} string %Sha256{"1f62d765474b6821b2b7028f106b0001d9ac2a92c8e5031efa87113c0fb0f294"} int32 %Bytes{32064} }
+		Component { string %Name{"manifest"} string %Sha256{"4b7d21da0e480c3a17153aad62002a9989fb46c66599051fe860c458c6a0af1d"} int32 %Bytes{2959} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"539ec02e308ec86b599d114a5a2ebd41aa9e888bb325d41c682faf99f0e9a385"} int32 %Bytes{658375} }
+		Component { string %Name{"banner"} string %Sha256{"aa0a93421fff9a6cecac6ea7ce2f5f184279136d4a937ea1c2c6487b9aaf999e"} int32 %Bytes{46088} }
+	}
 }
 
 Package
@@ -5801,6 +6319,32 @@ The particle shaders ship with the engine, so installing this needs nothing furt
 		Component { string %Name{"assets"} string %Sha256{"cd221062c04ff86d98025cbaf02b87c30b4ec52c42594696d00417bf9df681f4"} int32 %Bytes{43351} }
 		Component { string %Name{"banner"} string %Sha256{"dbd8bd83ab4a34da1910b83a7178067e1c7652147f35087dbc070aad3360961a"} int32 %Bytes{48672} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"edf82aca7907c23af4f4a8284122d6937fb84a8e0026fd1f62e3f17f3c3b2715"} int32 %Bytes{1047921} }
+	}
+
+	Version
+	{
+		string %Version{"1.11.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"3b97187bb13cf2f8d8d5a5c6be873e5e8222e7df91853139c72dcffa563ea996"}
+		string %BannerSha{"dbd8bd83ab4a34da1910b83a7178067e1c7652147f35087dbc070aad3360961a"}
+		string %Changelog{"plasma.particles 1.11.0 (previous: 1.10.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"07aae0c908f29e98f9216a272c5ca36c1d93333807b5e27cb70162c8b4fab67f"} int32 %Bytes{325873} }
+		Component { string %Name{"editor-win64"} string %Sha256{"23002bd1417f55f3ac0a8ada9e02f59463bc44b5848fda2f4b88bf10711d38cc"} int32 %Bytes{816956} }
+		Component { string %Name{"tool"} string %Sha256{"3b3a961935304bdfdd4f62b5bbc4ccd64cb4aabe90334f87f87f12bdb6302fae"} int32 %Bytes{7122} }
+		Component { string %Name{"icon"} string %Sha256{"3b97187bb13cf2f8d8d5a5c6be873e5e8222e7df91853139c72dcffa563ea996"} int32 %Bytes{52268} }
+		Component { string %Name{"manifest"} string %Sha256{"45da37c66c615a0d16836993d710828cb6b3d9011e346f75be808e367712a53c"} int32 %Bytes{9306} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"82876365cedb187fd3d8d5c6515bd894540879a7e1ef8151bc76c22a4d38a344"} int32 %Bytes{1048426} }
+		Component { string %Name{"assets"} string %Sha256{"cd221062c04ff86d98025cbaf02b87c30b4ec52c42594696d00417bf9df681f4"} int32 %Bytes{43351} }
+		Component { string %Name{"banner"} string %Sha256{"dbd8bd83ab4a34da1910b83a7178067e1c7652147f35087dbc070aad3360961a"} int32 %Bytes{48672} }
 	}
 
 	Version
@@ -6443,6 +6987,31 @@ Package
 		Component { string %Name{"editor-win64"} string %Sha256{"c90fe416523c1516492220afe9f5d593547d41ebbd3b8cc42539c4b81c17acd1"} int32 %Bytes{176624} }
 		Component { string %Name{"icon"} string %Sha256{"f4d0f6147b481c7aab78c41757b1f42de8b71d99a0daad396c315ba190667700"} int32 %Bytes{22894} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"f4d0f6147b481c7aab78c41757b1f42de8b71d99a0daad396c315ba190667700"}
+		string %BannerSha{"738d9ef9c09ac9956a77047f28cd5169b369c0821e5d87093df0bd967eecac76"}
+		string %Changelog{"plasma.procgen 1.4.0 (previous: 1.3.2)
+
+- Unity builds compile: the volume category in the task utilities has its own name.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"tool"} string %Sha256{"152aa35970c504b36edd5b1031eb41b64b749e4cdd88b3fde3c4a7452ce25ed5"} int32 %Bytes{8945} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"242444eb4a267e4c63322e7b275b2d05f9f0200a1b87d21a61a8ef0e6baa1e9e"} int32 %Bytes{355584} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"477c546fbf14bb3bf466d9eb180678c75b591291591f580fcfbc4852b688e34b"} int32 %Bytes{44987} }
+		Component { string %Name{"banner"} string %Sha256{"738d9ef9c09ac9956a77047f28cd5169b369c0821e5d87093df0bd967eecac76"} int32 %Bytes{42497} }
+		Component { string %Name{"manifest"} string %Sha256{"982eb8cc7d302c438a740dbbdf6a3ec5641eb2a42d6a190a080242a96442050e"} int32 %Bytes{3836} }
+		Component { string %Name{"assets"} string %Sha256{"9d3facc7899b09dd99ba11116856268faa855b94ca4e1ce3539ff7963a3aa69d"} int32 %Bytes{74773} }
+		Component { string %Name{"editor-win64"} string %Sha256{"f1ab864f82bd4866f7dbdcbd268aa7ac8189387dc9afcbe545ff7870dbe7cf12"} int32 %Bytes{176628} }
+		Component { string %Name{"icon"} string %Sha256{"f4d0f6147b481c7aab78c41757b1f42de8b71d99a0daad396c315ba190667700"} int32 %Bytes{22894} }
+	}
 }
 
 Package
@@ -6753,6 +7322,29 @@ Package
 		Component { string %Name{"icon"} string %Sha256{"68aa99d64e04b5de2d358a220f61d4d22d5c47adaf5e5f8cf8d8c3a7b4bd641b"} int32 %Bytes{18672} }
 		Component { string %Name{"manifest"} string %Sha256{"7c1abf284e5f25b8025ac9195e1e3b155f71e235c91907d95afb1b48420e1f57"} int32 %Bytes{2963} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"bdbc9645c3b160a51cf7aeed665152aa3f83cf469f8535ac9587f8183454cba7"} int32 %Bytes{24471} }
+		Component { string %Name{"tool"} string %Sha256{"d4354e2163bd84dede6cba5ea15beab9ec81abcd15eae839b0e274a9380e4053"} int32 %Bytes{9591367} bool %Optional{true} string %Label{"RenderDoc capture library (26 MB)"} }
+	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"68aa99d64e04b5de2d358a220f61d4d22d5c47adaf5e5f8cf8d8c3a7b4bd641b"}
+		string %BannerSha{"4ed86ca7fd25425c01d2f565e23af4c8cfbf91b1fa7019142365fa82096e5352"}
+		string %Changelog{"plasma.renderdoc 1.4.0 (previous: 1.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"sdk-win64"} string %Sha256{"449cdd7325238d3b46b70298bf0a6d5a24f80a154298ccae4417e595da233221"} int32 %Bytes{13879} }
+		Component { string %Name{"banner"} string %Sha256{"4ed86ca7fd25425c01d2f565e23af4c8cfbf91b1fa7019142365fa82096e5352"} int32 %Bytes{39256} }
+		Component { string %Name{"icon"} string %Sha256{"68aa99d64e04b5de2d358a220f61d4d22d5c47adaf5e5f8cf8d8c3a7b4bd641b"} int32 %Bytes{18672} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"a04840e91a79824ea208bdcb2910d1b5cd085f075ba02de6d51d66ae15baf01e"} int32 %Bytes{24475} }
+		Component { string %Name{"manifest"} string %Sha256{"c940a08ace2531784f6557e2cc794f7ce860fd9a83c511072ea24fb75fb9479c"} int32 %Bytes{2966} }
 		Component { string %Name{"tool"} string %Sha256{"d4354e2163bd84dede6cba5ea15beab9ec81abcd15eae839b0e274a9380e4053"} int32 %Bytes{9591367} bool %Optional{true} string %Label{"RenderDoc capture library (26 MB)"} }
 	}
 }
@@ -7127,6 +7719,32 @@ Self-contained: RmlUi and its SVG support are compiled into the plugin, and the 
 		Component { string %Name{"icon"} string %Sha256{"ef7fe6bd2dc1a77ab83aa594a080ea465ac4bfd3e9f6d56032b1f980a13834a3"} int32 %Bytes{62650} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"f2dd4bd32418ea78b821a97e45aad8edb024e2ba655b08950bd233c853b07248"} int32 %Bytes{2343140} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"ef7fe6bd2dc1a77ab83aa594a080ea465ac4bfd3e9f6d56032b1f980a13834a3"}
+		string %BannerSha{"1dae90758b59989423564e26763046fa6b6fc7f84fd162d8bf57ec273cd23253"}
+		string %Changelog{"plasma.rmlui 1.4.0 (previous: 1.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"030a10d01e01fe67b7c36422b47693cdd37d17edb46196b5d78b33a139b7b249"} int32 %Bytes{236860} }
+		Component { string %Name{"banner"} string %Sha256{"1dae90758b59989423564e26763046fa6b6fc7f84fd162d8bf57ec273cd23253"} int32 %Bytes{41927} }
+		Component { string %Name{"tool"} string %Sha256{"3abd3bdf69aadaa6a385be5e5700be3cb4249eef39d5c29af83210eb97966634"} int32 %Bytes{1850} }
+		Component { string %Name{"assets"} string %Sha256{"6f27b95642e314785d15fc7c3929d601ec3c02784c031c1f0af7335dd5ef6055"} int32 %Bytes{726647} }
+		Component { string %Name{"manifest"} string %Sha256{"9966d36823b65bbfaf6aa2c7450a00ff9463dff9b49a24e2d38cb225b0846079"} int32 %Bytes{11760} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"a01d0129d086926e66011e397ba84e10bbab76f1a77afa1e8aa31de9f67700e1"} int32 %Bytes{2343256} }
+		Component { string %Name{"icon"} string %Sha256{"ef7fe6bd2dc1a77ab83aa594a080ea465ac4bfd3e9f6d56032b1f980a13834a3"} int32 %Bytes{62650} }
+		Component { string %Name{"editor-win64"} string %Sha256{"f46b801b0a9d56dc0852c7c9e731658b3dcafcb96afb0f27d1cbfdc062827b2f"} int32 %Bytes{3544927} }
+	}
 }
 
 Package
@@ -7405,6 +8023,30 @@ Currently a work-in-progress skeleton: the Sequence asset type, an empty timelin
 		Component { string %Name{"tool"} string %Sha256{"816ea79a675e8fe163d6afc2114ba8367c00de01ad757be932b1cb1139e565c2"} int32 %Bytes{1052} }
 		Component { string %Name{"editor-win64"} string %Sha256{"dbaf11bedc334c945bc7f42f86245b07dc7797c8558795eac65ed154e89d8ea5"} int32 %Bytes{673515} }
 	}
+
+	Version
+	{
+		string %Version{"0.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"7f3652f7bb1a8dad6d504b6a7100199f1d57ed604f6dc8ef798cdeaaf814ef82"}
+		string %BannerSha{"55f63852fb9143fb98dc0a82adfd388097533c7d1189263151a066838151ce1b"}
+		string %Changelog{"plasma.sequencer 0.4.0 (previous: 0.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"runtime-win64"} string %Sha256{"26cd6a4f021820002d7112e26413342b01cc2b6863c18fd2ea20e856cecc79f4"} int32 %Bytes{171893} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"4b6e054bd991372fb4efc7cb5050c4f5acde928fea259ca6ec42046dc8c721c5"} int32 %Bytes{55672} }
+		Component { string %Name{"banner"} string %Sha256{"55f63852fb9143fb98dc0a82adfd388097533c7d1189263151a066838151ce1b"} int32 %Bytes{44481} }
+		Component { string %Name{"icon"} string %Sha256{"7f3652f7bb1a8dad6d504b6a7100199f1d57ed604f6dc8ef798cdeaaf814ef82"} int32 %Bytes{30074} }
+		Component { string %Name{"tool"} string %Sha256{"816ea79a675e8fe163d6afc2114ba8367c00de01ad757be932b1cb1139e565c2"} int32 %Bytes{1052} }
+		Component { string %Name{"manifest"} string %Sha256{"956f937cd776ee95c56ce1364347190e7cc702e8ac9f91c3b85c076398fddff2"} int32 %Bytes{3941} }
+		Component { string %Name{"editor-win64"} string %Sha256{"e6fc35452ea860c1f3aab1e0617bb85a1ecf0aa610c95a0627d30292dab4aa35"} int32 %Bytes{670311} }
+	}
 }
 
 Package
@@ -7642,6 +8284,28 @@ Configure the app id in RuntimeConfigs/PlatformServices.ddl (backend block 'stea
 		Component { string %Name{"runtime-win64"} string %Sha256{"3f0db692fea4018f88137f8197e3883e39829b0a709a12fbeff51c7f6c8db332"} int32 %Bytes{135482} }
 		Component { string %Name{"icon"} string %Sha256{"77fcd36be3776cd0528c30a99d5b7ad7f1aaadeee6c40de67aa95fa4c3167dcd"} int32 %Bytes{36782} }
 		Component { string %Name{"manifest"} string %Sha256{"d1bef03424f5bb7ba234d072e9b604e0e1ef671c531b0a3b5180e479ef1301e2"} int32 %Bytes{2810} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"e3a881c8103acae277f7059a9f19b26acec71aad5187d1ad53e1a7b9b332a17b"} int32 %Bytes{14166} }
+	}
+
+	Version
+	{
+		string %Version{"1.3.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"77fcd36be3776cd0528c30a99d5b7ad7f1aaadeee6c40de67aa95fa4c3167dcd"}
+		string %BannerSha{"226279f15ea279ac4e11ff4971f33b8a9af5ed97052c6f9e41c3acb38e64bd2a"}
+		string %Changelog{"plasma.steam 1.3.0 (previous: 1.2.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"banner"} string %Sha256{"226279f15ea279ac4e11ff4971f33b8a9af5ed97052c6f9e41c3acb38e64bd2a"} int32 %Bytes{42900} }
+		Component { string %Name{"manifest"} string %Sha256{"27daece798bd61b9ddaf2601348fe12d8daa91a1747bca486a622360a3f2678c"} int32 %Bytes{2810} }
+		Component { string %Name{"icon"} string %Sha256{"77fcd36be3776cd0528c30a99d5b7ad7f1aaadeee6c40de67aa95fa4c3167dcd"} int32 %Bytes{36782} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"d137bead3b8cf1e1e917f8c537bfc67560732eca68037f8d0909a89664dd48b4"} int32 %Bytes{135493} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"e3a881c8103acae277f7059a9f19b26acec71aad5187d1ad53e1a7b9b332a17b"} int32 %Bytes{14166} }
 	}
 }
@@ -7999,6 +8663,39 @@ The terrain shaders ship with the engine, so installing this needs nothing furth
 		Component { string %Name{"editor-win64"} string %Sha256{"dfe4940ca40ab03cb4572d1c0c747a7b09e3ee54261d4789cd871cfc60d4678a"} int32 %Bytes{13234} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"e411d42f2a060a2f1d1989a15f89e0bf2dded21839e9d41377bdea5153fd91e4"} int32 %Bytes{38588} }
 	}
+
+	Version
+	{
+		string %Version{"1.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"b4da956b7c5176b8c032a37d61f7cc88561ee34f53765ae1f418339d133c050b"}
+		string %BannerSha{"15253bdc9de5c334b8746e91d229f577cbf23addd4794cf23a3260f44bba3685"}
+		string %Changelog{"plasma.terrain 1.5.0 (previous: 1.4.0)
+
+- Terrain mode in the editor: sculpt (raise, lower, smooth, flatten, noise), paint layers and cut holes in heightfields with live previews, one undo step per stroke across tiles and partition cells.
+- Pattern and Erode brushes: built-in and image patterns, stamped or tiled with rotation and scale; thermal and seeded hydraulic erosion across tiles with a deposit layer.
+- Terrain Brush asset (.plTerrainBrushAsset): brush presets with thumbnails, shown in a Brushes panel with keys 1 to 8, New brush and Save to asset.
+- Terrain Layers panel along the view's edge: add a layer from a texture, delete or lock layers, open a layer's texture or the material, and collapse the panel to a tab.
+- Quick-pick ring on Space for layers and brushes, with Radius, Strength and Softness sliders in its centre.
+- Tiles tab extends a terrain: click a free slot beside it to add a tile whose heights continue the shared edges.
+- Layers blend by height with noise-warped interpolation, and Paint and Erase fall off over at least two vertices so painted edges never step along the grid.
+- MCP tools terrain_stroke, terrain_brushes, terrain_layers and terrain_add_tile.
+- Terrain systems no longer race the renderer: views bind a per-frame snapshot of the published textures.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"banner"} string %Sha256{"15253bdc9de5c334b8746e91d229f577cbf23addd4794cf23a3260f44bba3685"} int32 %Bytes{37208} }
+		Component { string %Name{"assets"} string %Sha256{"1bc07c254235f3191fa5b12840448b70f76f22518a8b7dba197c1253d4123e2f"} int32 %Bytes{83387} }
+		Component { string %Name{"tool"} string %Sha256{"1db8f473a7b43300e421cda2e446251df9859d004306c15cbf729f1cfc4ce2b7"} int32 %Bytes{3267} }
+		Component { string %Name{"manifest"} string %Sha256{"8f2dafaafadfa7463ffc8c1910f02d2601b30a10e5cc47dcc9d45f34c3a7d9f9"} int32 %Bytes{5756} }
+		Component { string %Name{"icon"} string %Sha256{"b4da956b7c5176b8c032a37d61f7cc88561ee34f53765ae1f418339d133c050b"} int32 %Bytes{28504} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"b4e7d66c51ef3367ec596289de62ce77f523ae1dd5b2f48458090e7fb3bc2e78"} int32 %Bytes{291083} }
+		Component { string %Name{"editor-win64"} string %Sha256{"cd048dbb68420954378ded490d2ea337d08aaf1cbec2bcb3eb8163a5e5fae65f"} int32 %Bytes{409045} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"ddcbb6bb8d624b89a62f8375b8ffcfe03b454ab426ea206ba9bcf5d4f4029217"} int32 %Bytes{107778} }
+	}
 }
 
 Package
@@ -8169,6 +8866,29 @@ Package
 		Component { string %Name{"editor-win64"} string %Sha256{"596904b9231f0971d6ee2e9fec647a493d273893374260995f5e1599b87c189d"} int32 %Bytes{12619375} }
 		Component { string %Name{"manifest"} string %Sha256{"6dd42ee254cfd2839fd1782fcfbc05822634340ee6d9e121c50ab6e31a7480db"} int32 %Bytes{82973} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"ba9b70ae91426a94f1006a326bb84e71cd6caca8d554b307672422d1f01f4ee1"} int32 %Bytes{3087170} }
+		Component { string %Name{"banner"} string %Sha256{"fff569659828751448ecdd2d16f48f3a0df0a6e4d5768bffcfaa49c410b3f194"} int32 %Bytes{41241} }
+	}
+
+	Version
+	{
+		string %Version{"0.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"1a9b214098a1f3e980cc7899b9f950a6f5887dfface64a576426f75a2d2f66c9"}
+		string %BannerSha{"fff569659828751448ecdd2d16f48f3a0df0a6e4d5768bffcfaa49c410b3f194"}
+		string %Changelog{"plasma.usd 0.5.0 (previous: 0.4.0)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"tool"} string %Sha256{"0778ee629eeb01e870efb0e8ec6bccaac10b20d91c9eda0389aea1f3d55e6a3a"} int32 %Bytes{5429} }
+		Component { string %Name{"editor-win64"} string %Sha256{"1962c671390829c2c99372e54bd98aecedbc60ba4554cfd1f12f969768306e23"} int32 %Bytes{12617264} }
+		Component { string %Name{"icon"} string %Sha256{"1a9b214098a1f3e980cc7899b9f950a6f5887dfface64a576426f75a2d2f66c9"} int32 %Bytes{34630} }
+		Component { string %Name{"manifest"} string %Sha256{"30ecbad622eec4e825e2c6d13095d4029300108ef0026adcd9febb2b68630280"} int32 %Bytes{82969} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"995e81d3905cf5e66388984a2940a39c78daaf2f9aae1039577d3090b9ed7cc8"} int32 %Bytes{3087171} }
 		Component { string %Name{"banner"} string %Sha256{"fff569659828751448ecdd2d16f48f3a0df0a6e4d5768bffcfaa49c410b3f194"} int32 %Bytes{41241} }
 	}
 }
@@ -8437,6 +9157,32 @@ Package
 		Component { string %Name{"banner"} string %Sha256{"8ebf11663969a85b2e75ecea8cc4bbe559a345ab5d852a4f7b958ba3f9dc120e"} int32 %Bytes{43621} }
 		Component { string %Name{"assets"} string %Sha256{"b8a4a7ad090c6d0ad08874e74e1806a18124c0a5e771ed61c8cfdda4d9d8b562"} int32 %Bytes{46558} }
 		Component { string %Name{"icon"} string %Sha256{"ba1bb8c01432e6593c724d58a0b088758be8da46d9d934a3656ef06e10abe2a1"} int32 %Bytes{36620} }
+	}
+
+	Version
+	{
+		string %Version{"0.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"ba1bb8c01432e6593c724d58a0b088758be8da46d9d934a3656ef06e10abe2a1"}
+		string %BannerSha{"8ebf11663969a85b2e75ecea8cc4bbe559a345ab5d852a4f7b958ba3f9dc120e"}
+		string %Changelog{"plasma.vegetation 0.5.0 (previous: 0.4.2)
+
+- The toolbar holds only the paint tool; Fill stays in the Scene menu and the Vegetation panel, and the panel uses the vegetation type icon.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"35e40b4591cbed816689c9ab39861550a0b4bfe9b79291997482de40412b5c92"} int32 %Bytes{140461} }
+		Component { string %Name{"editor-win64"} string %Sha256{"7f6aab9e111aee6f3e54727f5a4a518c8d2dbdc039f398d0d44f70935a843c10"} int32 %Bytes{459163} }
+		Component { string %Name{"tool"} string %Sha256{"8d79d33e96fbd180bf94c4f1ec88ed2e55b46e737d417d077d34e65e8d50d1aa"} int32 %Bytes{5165} }
+		Component { string %Name{"banner"} string %Sha256{"8ebf11663969a85b2e75ecea8cc4bbe559a345ab5d852a4f7b958ba3f9dc120e"} int32 %Bytes{43621} }
+		Component { string %Name{"manifest"} string %Sha256{"aecf460cad32f63da941d73afdc6095d5271989f383c971311c489ee9a547c50"} int32 %Bytes{6010} }
+		Component { string %Name{"assets"} string %Sha256{"b8a4a7ad090c6d0ad08874e74e1806a18124c0a5e771ed61c8cfdda4d9d8b562"} int32 %Bytes{46558} }
+		Component { string %Name{"icon"} string %Sha256{"ba1bb8c01432e6593c724d58a0b088758be8da46d9d934a3656ef06e10abe2a1"} int32 %Bytes{36620} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"fb77f63cb6377edbfebc01b0b42a20989292befdce24ea58eec2e7f1233d7bbd"} int32 %Bytes{578821} }
 	}
 }
 
@@ -8779,6 +9525,31 @@ Package
 		Component { string %Name{"sdk-win64"} string %Sha256{"7605d2ed328be3a4065c0d6b163a9731fd6f68ad19ccd91dd4279376c23cc988"} int32 %Bytes{68584} }
 		Component { string %Name{"icon"} string %Sha256{"7ed81a9f3b29d02b98c62163dd130236ea7746cbd60a2e6f5517528d8a96770e"} int32 %Bytes{35907} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"839728716a64a8cf8aa7bcfa3f2b672e3c444b67000bd33133e741c76c664ed6"} int32 %Bytes{258497} }
+	}
+
+	Version
+	{
+		string %Version{"1.5.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"7ed81a9f3b29d02b98c62163dd130236ea7746cbd60a2e6f5517528d8a96770e"}
+		string %BannerSha{"67f70c6fdaaf6e969c2cad742d13bd35895d1bcd8809b43bc1b8b1b09b362747"}
+		string %Changelog{"plasma.visualscript 1.5.0 (previous: 1.4.2)
+
+- Dragging a wire onto empty canvas ranks the node palette by the script data type of the wire.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Requires { string %Id{"plasma.assets"} string %Range{"^1.0"} }
+		Component { string %Name{"tool"} string %Sha256{"568f46b9114aeb977ab856a54e40428f4178ed904ec6c4458797754747a0ec36"} int32 %Bytes{7859} }
+		Component { string %Name{"manifest"} string %Sha256{"60368f9e1d72fc2a644c9ce8f500c86e7d794eb961293a3c05d208587e0d9510"} int32 %Bytes{4084} }
+		Component { string %Name{"banner"} string %Sha256{"67f70c6fdaaf6e969c2cad742d13bd35895d1bcd8809b43bc1b8b1b09b362747"} int32 %Bytes{45332} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"7605d2ed328be3a4065c0d6b163a9731fd6f68ad19ccd91dd4279376c23cc988"} int32 %Bytes{68584} }
+		Component { string %Name{"icon"} string %Sha256{"7ed81a9f3b29d02b98c62163dd130236ea7746cbd60a2e6f5517528d8a96770e"} int32 %Bytes{35907} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"9680256d7e04874fb6f3f0ca846dc631681310dbb6b0e0e6581f532210d15c47"} int32 %Bytes{258492} }
+		Component { string %Name{"editor-win64"} string %Sha256{"ce39b0657bd3adeabd2f9386c25d035eaca852da28374afb6e888b8f7b31f39c"} int32 %Bytes{513571} }
 	}
 }
 
@@ -9143,6 +9914,31 @@ The water shaders and the default Ocean/River/Lake profiles ship with the engine
 		Component { string %Name{"banner"} string %Sha256{"e4738313c2d5d58debfcad7e15c3278028217dc9cf70ca96430081711fe1a9b4"} int32 %Bytes{42439} }
 		Component { string %Name{"sdk-win64"} string %Sha256{"ec77da98f1986fb62009206ac9bd47ad431c3dd2ff6529c0173300ebe0b80b69"} int32 %Bytes{105206} }
 	}
+
+	Version
+	{
+		string %Version{"2.1.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"36b6ada5a31c22df6934c857ff88688496df2c0e868693d7fb335f507f55a453"}
+		string %BannerSha{"e4738313c2d5d58debfcad7e15c3278028217dc9cf70ca96430081711fe1a9b4"}
+		string %Changelog{"plasma.water 2.1.0 (previous: 2.0.1)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"tool"} string %Sha256{"074e233ce9dfd34aac35fa3773d4f7c7a8838aa6641c6e8c4c70f0a7b02582eb"} int32 %Bytes{3434} }
+		Component { string %Name{"icon"} string %Sha256{"36b6ada5a31c22df6934c857ff88688496df2c0e868693d7fb335f507f55a453"} int32 %Bytes{35132} }
+		Component { string %Name{"manifest"} string %Sha256{"5576e4fc25ad3762d264e907394e27dd4ed6849f7b2f2ab018472d6af0860eb7"} int32 %Bytes{7032} }
+		Component { string %Name{"editor-win64"} string %Sha256{"5a4fd4e4e24608d3fbcd33a3a1bbd950099a3ab50238c710a7929b1aafe97fa3"} int32 %Bytes{315459} }
+		Component { string %Name{"assets"} string %Sha256{"a6a9a9c61da4a7655a74fd924708ce7e8469c9375218054b13fdcf4fe9e95490"} int32 %Bytes{63636} }
+		Component { string %Name{"banner"} string %Sha256{"e4738313c2d5d58debfcad7e15c3278028217dc9cf70ca96430081711fe1a9b4"} int32 %Bytes{42439} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"ec77da98f1986fb62009206ac9bd47ad431c3dd2ff6529c0173300ebe0b80b69"} int32 %Bytes{105206} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"f8917d0b17deea53f50eac993d761eb658d9e0e9822fd67b3dbb9e57a8fa247d"} int32 %Bytes{489012} }
+	}
 }
 
 Package
@@ -9441,6 +10237,28 @@ Windows only, and binds to the system XInput library - nothing to install."}
 		Component { string %Name{"icon"} string %Sha256{"5609648af86915deb784881eeefbfec52eeb1ab38d7012b7d51f03ed3284ac27"} int32 %Bytes{75844} }
 		Component { string %Name{"manifest"} string %Sha256{"9910efbbbdef53f4fd4a2fccdbdcf2fcd80d9793cff05b8c295f252641a7af07"} int32 %Bytes{1886} }
 	}
+
+	Version
+	{
+		string %Version{"1.4.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{"0.13.0"}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"5609648af86915deb784881eeefbfec52eeb1ab38d7012b7d51f03ed3284ac27"}
+		string %BannerSha{"2df8b48b20ab35bc6d1087a798a0882ef4fb8a9025d607c729eba1ba004d507e"}
+		string %Changelog{"plasma.xboxcontroller 1.4.0 (previous: 1.3.2)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"sdk-win64"} string %Sha256{"1256a43f38abaa9709645658e0d40d32df2d495d2c01cad9df565c5fbb39ebaa"} int32 %Bytes{3254} }
+		Component { string %Name{"banner"} string %Sha256{"2df8b48b20ab35bc6d1087a798a0882ef4fb8a9025d607c729eba1ba004d507e"} int32 %Bytes{54254} }
+		Component { string %Name{"icon"} string %Sha256{"5609648af86915deb784881eeefbfec52eeb1ab38d7012b7d51f03ed3284ac27"} int32 %Bytes{75844} }
+		Component { string %Name{"manifest"} string %Sha256{"57076d2ea11b620146f5922bcde2737e9084631d53fe907cfdab8a84c82ee8b8"} int32 %Bytes{1889} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"8b04371d29aff3c9424ed8c2b7e56fb03c8161b562bc21785a914770f92a7233"} int32 %Bytes{25349} }
+	}
 }
 
 Package
@@ -9473,6 +10291,29 @@ Package
 		Component { string %Name{"icon"} string %Sha256{"1ce6d6a92234ceab4512d12d58a2314ac3688d9e7aa1a6ad6938bb1f2089d723"} int32 %Bytes{4031} }
 		Component { string %Name{"banner"} string %Sha256{"2b30f527310653e50f40c8dc13992c15bac11f96aab8929faca859ad563d9d39"} int32 %Bytes{13688} }
 		Component { string %Name{"manifest"} string %Sha256{"9306102162f15e7344a90bd0de559cb1437b038027594c1dbc17447fce5ab2da"} int32 %Bytes{1975} }
+	}
+
+	Version
+	{
+		string %Version{"1.1.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %IconSha{"1ce6d6a92234ceab4512d12d58a2314ac3688d9e7aa1a6ad6938bb1f2089d723"}
+		string %BannerSha{"2b30f527310653e50f40c8dc13992c15bac11f96aab8929faca859ad563d9d39"}
+		string %Changelog{"plasma.xess 1.1.0 (previous: 1.0.0)
+
+- XeSS 3 Frame Generation and Xe Low Latency on D3D12, for the engine's frame generation and low-latency frameworks.
+- Runtime libraries load from the plugin directory when the editor runs the plugin from its loaded copy.
+- The plugin builds as one unity file.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"icon"} string %Sha256{"1ce6d6a92234ceab4512d12d58a2314ac3688d9e7aa1a6ad6938bb1f2089d723"} int32 %Bytes{4031} }
+		Component { string %Name{"banner"} string %Sha256{"2b30f527310653e50f40c8dc13992c15bac11f96aab8929faca859ad563d9d39"} int32 %Bytes{13688} }
+		Component { string %Name{"manifest"} string %Sha256{"66de81a39c8a26ce7c62ef444be82f50a3ec698b25a563ae6a58d4573b3b2c6e"} int32 %Bytes{2264} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"ecb1d2512bf9dfc204304608df79725c8decaf4e9a03c479fa1d8f443528ca26"} int32 %Bytes{73099826} }
 	}
 }
 
@@ -9509,6 +10350,27 @@ Works with any XR runtime the engine supports. Physics queries go through the en
 		Component { string %Name{"editor-win64"} string %Sha256{"d9a549723e7fe5cfbe5467ec686ed7526961fee3775e35fd7bc9dfe057b39043"} int32 %Bytes{27164} }
 		Component { string %Name{"runtime-win64"} string %Sha256{"dd9c9fd040e254e71e9d504b0686c04c8f7ab6368117acdf81a34d656f6e979c"} int32 %Bytes{161509} }
 		Component { string %Name{"manifest"} string %Sha256{"df5fb7366f655a03ed43b38c646bac10331012750973222634cbe778af01ed96"} int32 %Bytes{3053} }
+		Component { string %Name{"assets"} string %Sha256{"e78a0c23cfb23509b8b157c19e8e8878de7c4b56513994ac0d70aa506e8586b3"} int32 %Bytes{68371} }
+	}
+
+	Version
+	{
+		string %Version{"1.1.0"}
+		string %Channel{"stable"}
+		string %MinEngine{"0.13.0"}
+		string %MaxEngine{""}
+		string %AbiTag{"win64-msvc19-0.13.0-abi7-dev"}
+		string %Changelog{"plasma.xrtoolkit 1.1.0 (previous: 1.0.0)
+
+- Rebuilt for engine 0.13.0; no functional changes.
+- Built for PlasmaEngine 0.13.0, Windows x64 Development, ABI win64-msvc19-0.13.0-abi7-dev. Packages built for 0.12.x do not load in 0.13.0.
+- Refreshed package SDK headers and import libraries from the release build; rebuild project C++ code against this engine and these package versions.
+- This release has Windows components only. Linux and macOS games stay on the 0.12.0 packages until those platforms are rebuilt."}
+		Component { string %Name{"manifest"} string %Sha256{"957c0e2d9f74b2ed4320a694749b5668181c6dfb75c86a6646d3578708ec69ae"} int32 %Bytes{3050} }
+		Component { string %Name{"editor-win64"} string %Sha256{"9aa27ecaf02e8181fa473e76f345d8db34dbcfdc7cb7c91a73e4fcfbe5725993"} int32 %Bytes{27166} }
+		Component { string %Name{"sdk-win64"} string %Sha256{"a383cd72fa23494919feb21f06023f93f957eee2009fb75c0262dd9d47935ae5"} int32 %Bytes{22689} }
+		Component { string %Name{"tool"} string %Sha256{"b044630f789e30598967edfccb81e61bbbcaeab53d951f037f7e4b3fcf54ea02"} int32 %Bytes{2102} }
+		Component { string %Name{"runtime-win64"} string %Sha256{"b4e21a6cba2fff03bb1406523fc529fc27e700be1e339bc2f6a05aeca0ff17dc"} int32 %Bytes{161513} }
 		Component { string %Name{"assets"} string %Sha256{"e78a0c23cfb23509b8b157c19e8e8878de7c4b56513994ac0d70aa506e8586b3"} int32 %Bytes{68371} }
 	}
 }
