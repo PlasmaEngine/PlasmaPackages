@@ -1,0 +1,1511 @@
+{
+  "engineVersion": "0.14.0",
+  "abi": "win64-msvc19-0.14.0-abi20-dev",
+  "platform": "Windows x64 Development",
+  "packages": [
+    {
+      "id": "plasma.ai",
+      "version": "1.7.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "06799910951db1915a985d19ede32ff88d2850f02a30fd0eb09e542c059089ba",
+          "bytes": 141674
+        },
+        {
+          "name": "manifest",
+          "sha256": "fccec77227c3295647b68a4a4857815d224f196652bc208130fff5e95f9b1524",
+          "bytes": 11268
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "6061c1d93de4386e7bf69b1ca64ad7264e995dee9eba74ae2e47c2fcb072369b",
+          "bytes": 1568211
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "9707d2eb0ee33148992e6f313f67914af445bcb02ed1ca33228651fc58130353",
+          "bytes": 1634348
+        },
+        {
+          "name": "icon",
+          "sha256": "7d95a05faf9cfdf69171f4a170b66619b91a9135591de7ca2ead09dac0a36f3b",
+          "bytes": 32881
+        },
+        {
+          "name": "banner",
+          "sha256": "80b3ccbe902f351c20d3efd03af43ce416a0d0e7d7ced05001fb04007a27b93c",
+          "bytes": 35926
+        },
+        {
+          "name": "tool",
+          "sha256": "94565492cfb4857f015cc0c029f5165494548f1b113589ab7bc5799a31739c9c",
+          "bytes": 13774
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "4b67fd259b32902b4510e3a9ac108ee9d001c363afd020b6a31781614736fe24",
+          "bytes": 488190
+        }
+      ]
+    },
+    {
+      "id": "plasma.amplitude",
+      "version": "1.4.1",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "c8001d875ecbb91d5b71ecbf852bb416367c3ca0838b15a3be07391377858067",
+          "bytes": 7389
+        },
+        {
+          "name": "manifest",
+          "sha256": "74ad12be593faabc1dbc4ee1c1f981e8c3db8c7d1d94bd34a4f69e59752a1d3c",
+          "bytes": 4283
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "1a152dbfcaf17710eb1bf5febe988c8b65675424372f3cc4184ae2a77f3963ab",
+          "bytes": 2097179
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "55857e7ac9051cfcd65fff2d9b77decc24ce4d3223caaf2d59122dbcbbd3b5b4",
+          "bytes": 140583
+        },
+        {
+          "name": "icon",
+          "sha256": "6ca1117736fc23b050900ebce3ada900ae081a52ed9a0e119325dbd28615aeb5",
+          "bytes": 27119
+        },
+        {
+          "name": "banner",
+          "sha256": "a67bcf4e88b1ac6497690994ef85f9226cdef0c8e8efaefe68ba0041392a2456",
+          "bytes": 45155
+        },
+        {
+          "name": "tool",
+          "sha256": "fa13047328550bf0f387cf0b27a6d08eee96a627dfbebb155d1fc78f13f92194",
+          "bytes": 1176
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "db03e4fc0909f0819028a95889aacef2564537585438f1956aa82ae2dae7b50b",
+          "bytes": 39556
+        }
+      ]
+    },
+    {
+      "id": "plasma.angelscript",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "e6f6de6ca2d5110aa00a50d91ec99f8755b7745f64cb433797144135b6f2ab51",
+          "bytes": 3423
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "09d249722beec5dc4ab687ea90c31df1661a828407d3285b44df002946e39c1d",
+          "bytes": 913714
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "a563a93814ced5127654c306655126708cec47e2f6d40a115da92380bcaf278c",
+          "bytes": 1350517
+        },
+        {
+          "name": "tool",
+          "sha256": "44254c180fc883ce03b4fa8681dc756459d1cfab4da5f069edb110c7ceda984c",
+          "bytes": 1176
+        },
+        {
+          "name": "icon",
+          "sha256": "35d56c739f2722607cbb3aa730cc162a293be9e738d47d19f6e1bb71f8c31172",
+          "bytes": 27329
+        },
+        {
+          "name": "banner",
+          "sha256": "241f5e7550ee1d3bb6647da90dd91b899f8d39e3b217e7604a912853c4681c25",
+          "bytes": 51731
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "ce2ddddc07a63a444c098602419c4f8c08ae4c331c6cdae3c319ab7df93a82d2",
+          "bytes": 56899
+        }
+      ]
+    },
+    {
+      "id": "plasma.audio",
+      "version": "2.6.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "682385a8477dd64ac27fb65c23025c31bf645f00b25a80dd5115f0a6b448afcd",
+          "bytes": 1253126
+        },
+        {
+          "name": "manifest",
+          "sha256": "517c06ce2bac98f92d5883912c2c8c2ebf518822d2f46925ecc9c67ad95ce194",
+          "bytes": 13401
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "5a2112acdb8712810e521d5abe09b4245e16c3b910d1ad898c15fb21dbe95a18",
+          "bytes": 1813671
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "568c79fe9b07f36bf451d2f06424b169b0783c314cef7b891050bf432fc1c456",
+          "bytes": 2083152
+        },
+        {
+          "name": "tool",
+          "sha256": "4df44abae70eed895f2a699f45405f64f7690a2385d45c37af096176c9f8b7d5",
+          "bytes": 8599
+        },
+        {
+          "name": "icon",
+          "sha256": "156397f6c4b1fa9daf3e864645b85741ddc15a44cada8d79d349366bdaa0ff6c",
+          "bytes": 35720
+        },
+        {
+          "name": "banner",
+          "sha256": "d86c8f11eba56c4f3df7084557e4a3a336f0be6ad7567ec5af5bfd5220b476ec",
+          "bytes": 46009
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "a601b2b194c6003b99acda51ba446bf738d54cf9dfabe8d1341114ae79015de9",
+          "bytes": 1367034
+        }
+      ]
+    },
+    {
+      "id": "plasma.cameras",
+      "version": "1.3.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "45546fadd0f96823017f557cefae316e96dd492b107844fd641423ce96dc8512",
+          "bytes": 120073
+        },
+        {
+          "name": "manifest",
+          "sha256": "4013b0b8332b03dc265a72163ab9a3f9c2a7e45cad14bd2ff881e32fc44ec981",
+          "bytes": 5434
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "6b4a84a7d522630a2e04454d6dd02b4c66c3ce469be04e67a7b4e4d452317765",
+          "bytes": 379173
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "d9430d4f3941bf97321a8e6a6109214c1e78f0f81aed115f44bdf8ef187313ff",
+          "bytes": 27710
+        },
+        {
+          "name": "tool",
+          "sha256": "788f5aea086469c010470676e7fda85bea6369a448d60b6391916660a94aa686",
+          "bytes": 8498
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "98595280c02ba8956be78887c5864dad2d1211d4aead513bcdf99124fe47ea40",
+          "bytes": 87261
+        }
+      ]
+    },
+    {
+      "id": "plasma.crowd",
+      "version": "1.0.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "6eec6638377007e3908e31fa7bd5d4614bc6b38dbadecd7fd31ffa1ac840fec5",
+          "bytes": 148415
+        },
+        {
+          "name": "manifest",
+          "sha256": "eb94f60afc173eccf87d6b3a25fa7646e9e7e047c86c1206b326c7b79783a8f3",
+          "bytes": 5320
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "5a2c738f086b1a818a41d9b3b5d19415627617140100783b9130a441c2e1dce0",
+          "bytes": 770246
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "32604f4074a38c553bcaf7cb26ab9cfa374da89c97b15d7ed22cd1c3ddf8ff1b",
+          "bytes": 114827
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "d44e22769da0b9870ea212dabe601b277710e1ffcfcfe0327b903922b79b200c",
+          "bytes": 163485
+        }
+      ]
+    },
+    {
+      "id": "plasma.csharp",
+      "version": "1.7.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "1a8c644ce25372f9a48211abfac6d8ac56847c444b679576b91dafe54bcd21ff",
+          "bytes": 19835
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "3628a55e157c328807d6024c174b96a580d65a089b438d785ee5840fbdae58ac",
+          "bytes": 693315
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "e3a049bd194131d2475308e8a7b716eb3bd3b4eb0516cc9beeeb4b2b8c84f83e",
+          "bytes": 8353320
+        },
+        {
+          "name": "assets",
+          "sha256": "0133a9f808483105c6708b115649e5d4abd371449d0930dbcdf713bc6866c148",
+          "bytes": 387
+        },
+        {
+          "name": "icon",
+          "sha256": "344a9d430c0f6f573b55e7c311516ea3a40ada6bb6ed8ca30ce486b7984429e7",
+          "bytes": 33353
+        },
+        {
+          "name": "banner",
+          "sha256": "9483edf25d160c3cebf49fa17e17057d980529041456ae0489fdd02f71f17fa4",
+          "bytes": 50064
+        },
+        {
+          "name": "tool",
+          "sha256": "72989ef53ff4bdae5275c2e62932af1f3366026ac88716d94cbd0916aa4d1581",
+          "bytes": 36835802
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "9fbc19b443388c15e78efb146dc4f7f343f69f03af9f7d5648f4011a807994c5",
+          "bytes": 54422
+        }
+      ]
+    },
+    {
+      "id": "plasma.diversion",
+      "version": "0.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "88ce1d481cd90e1b18a8876f7c6cc10d7fda5427c13d42adac656dfdbe42637d",
+          "bytes": 2812
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "3d2ecf4363e7bff799bcdcbe37c64b8a653652c022cb8cbd4fab727fdbbc82f8",
+          "bytes": 684420
+        },
+        {
+          "name": "localization",
+          "sha256": "07dbe02e000085e6e0b0fe299fa45f188460ee9485231a21200a4c36342d1a86",
+          "bytes": 479
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "180ebdcbdc15f41d8331800ff9ceb1d753490b8cbaad8a261dca8ef3abbdf88d",
+          "bytes": 33923
+        }
+      ]
+    },
+    {
+      "id": "plasma.dlss",
+      "version": "2.1.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "66fceac601678a5f4378cc5c6b329c6ab8f1d0a353693fcd59ca71a9f98e3410",
+          "bytes": 2063
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "42715b625c4f825ac25852e11ac8b8da77500b8dd8cebec762bda5a5ed0f070d",
+          "bytes": 68519
+        },
+        {
+          "name": "icon",
+          "sha256": "acb25c8ce2843a19d578fa373c3a95c3f3cfbe2aff208b76ec0708aaaa48e08f",
+          "bytes": 4031
+        },
+        {
+          "name": "banner",
+          "sha256": "c851a222b3959e3b1ef402cbdb904c9af7c567f742af0b7e4614f3414b9679ef",
+          "bytes": 15893
+        }
+      ]
+    },
+    {
+      "id": "plasma.eos",
+      "version": "1.4.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "075717f5ea36d4b5917beb8645a4696e4e8f50cf298c076b627a3fff5b77f36c",
+          "bytes": 2902
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "a500a504cce5df195a5d83235be0e83de6cbe9cb0000b1eaf3da47ac37214266",
+          "bytes": 209740
+        },
+        {
+          "name": "icon",
+          "sha256": "873f6bcc94c573cd26c35ba60482cd51190525648b49001e0a2b0cc3b268b13e",
+          "bytes": 25298
+        },
+        {
+          "name": "banner",
+          "sha256": "2d59e76c63eac5a4b86c156226e6baae1b9b04d9db99ff1bc7fd4fa5ccbde74f",
+          "bytes": 45582
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "b7299f173573f4cb0511d48b94344fb4200f2b6449e88a417e091f6400afa401",
+          "bytes": 21504
+        }
+      ]
+    },
+    {
+      "id": "plasma.fluid",
+      "version": "0.6.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "6f376730958aa30ee07c47e1c464dd01bc7e7a48ccc4878dbe911cad2a924025",
+          "bytes": 53737
+        },
+        {
+          "name": "manifest",
+          "sha256": "01b309f757d50f3b7f83af72be8a931c8dbb17b21dc5b9d321945e2c5fb6095c",
+          "bytes": 3986
+        },
+        {
+          "name": "icon",
+          "sha256": "ee4b45fe3a64b4a8776ba924e91a9e2e767eff216f7dff00a655c7e7cce3bce4",
+          "bytes": 37177
+        },
+        {
+          "name": "banner",
+          "sha256": "74452ad80df4ddc77281f340920c215c6ad9734bc471b21670c540a90dc17b90",
+          "bytes": 43532
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "c0df79720d5ffc5703449266f4056e4c0aaeb39149ca30017185d23e0a97c6e2",
+          "bytes": 339677
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "c40ae0ff1c428c09bb01ff0682f8885abee1f506314f5107e087fb084d8f1a8a",
+          "bytes": 45791
+        }
+      ]
+    },
+    {
+      "id": "plasma.fmod",
+      "version": "1.4.1",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "af686036a12f32abadfdd7ac4747825f84430bec6b0385c8336d9e2e50ab77f6",
+          "bytes": 24211
+        },
+        {
+          "name": "manifest",
+          "sha256": "e839038ea4b7973904558cf0ee81dc6c74150584658ff4204ff27958d981357b",
+          "bytes": 4586
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "e40984588c9849c8ff4f0d7da1b86ec538f4cd2c95456373a7896294eff63b70",
+          "bytes": 208411
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "eacac51b40417509969c713d73faee0eccb742e32237e51f8e43fdb4d0190f70",
+          "bytes": 543955
+        },
+        {
+          "name": "icon",
+          "sha256": "43a41e71af71cb85dcf42a136c8990addc1be2a690f6307a572fc608024abf86",
+          "bytes": 26999
+        },
+        {
+          "name": "banner",
+          "sha256": "1e0a3343f0426a6a837e6c45ee2c2f987bc10308c17917d01fed42c94470e5e0",
+          "bytes": 41974
+        },
+        {
+          "name": "tool",
+          "sha256": "59c5bf38caa326b3c1b5ac4da89e1cafd42ed983984013eae2621caac2a055cd",
+          "bytes": 3332
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "c60bd6e3366dcee600213b148daaf82376e536f85feebc6f6258162bdafbcf6f",
+          "bytes": 46132
+        }
+      ]
+    },
+    {
+      "id": "plasma.fps",
+      "version": "2.0.1",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "18c6ca4a62eb2a98bc2325e0e4696e671f7fac025dd27fb83e5f81f648083f8b",
+          "bytes": 131138
+        },
+        {
+          "name": "manifest",
+          "sha256": "b246da287e90a7fbdd544cf470572999797838cc397510be393d1807540a0095",
+          "bytes": 12232
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "8a0f5d79b7620995a2245a99f075958961af26a9694b6284e21f04bb62bed50f",
+          "bytes": 2039116
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "12f52ed3731bc823865d0e7c6690f1e28cb3419b3c3918b5173f4acf3d9b4df4",
+          "bytes": 1081739
+        },
+        {
+          "name": "tool",
+          "sha256": "2265cef8d4f92dba3a889ff468ca940763f3a35561ae7dff292cf35396079506",
+          "bytes": 146856
+        },
+        {
+          "name": "localization",
+          "sha256": "0e7b2d6a3942dfb974057e78b274974cf455488a727b09234208065b2b5def0b",
+          "bytes": 1030
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "df166d691438ff5e42b590e9bf06a2e63bf9622abfebaddf63d13f8014136955",
+          "bytes": 340173
+        }
+      ]
+    },
+    {
+      "id": "plasma.fsr",
+      "version": "1.2.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "87d6740a85e4ed06c82af6283c259e0f2e7d672d4221044af08987476c0064e3",
+          "bytes": 2625
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "de40d37c2a9d56ed361a95f77505c95b4a59a8820a63c8c304911a9cf15a240d",
+          "bytes": 109491921
+        },
+        {
+          "name": "icon",
+          "sha256": "7dddd759951358c1fec700bfe6aaaf3290c30b81ca5c15e9472444dc87d55328",
+          "bytes": 4029
+        },
+        {
+          "name": "banner",
+          "sha256": "94d8816ffefe7611d14dbe05caa12cdee48a24103e0549160feb7ffd07a5f8e2",
+          "bytes": 15721
+        }
+      ]
+    },
+    {
+      "id": "plasma.gamecomponents",
+      "version": "2.3.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "2a4702d5944970ae295684d738e72565c8c498d85e33d4936b1ad8481fc06b8a",
+          "bytes": 33406
+        },
+        {
+          "name": "manifest",
+          "sha256": "5503ad5bd701e5ad79079fcd68ada517f2ff76d798673102fe5192bb8a4c3942",
+          "bytes": 3745
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "a2fb6badc47f43ef2f5ffe04efb193fa2b2275309925dd620923a3b42075e01f",
+          "bytes": 791565
+        },
+        {
+          "name": "icon",
+          "sha256": "ef44d8b55108540de93047b182202e5468d3bc5e3f586a2ba8a0f04a1924fed5",
+          "bytes": 31881
+        },
+        {
+          "name": "banner",
+          "sha256": "c8c8924f167c95e1e7a2b4cff4f468c3935d5da13fc337b0826d0577958ed55b",
+          "bytes": 45660
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "0e858de8dda54f59561c01089e36620c31f37345b6af370658f39d8ba121493a",
+          "bytes": 56831
+        }
+      ]
+    },
+    {
+      "id": "plasma.gameui",
+      "version": "1.7.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "37b35de7d794836395ae639589ea8488b39f04d527d20f78df7a4f11bc070cd5",
+          "bytes": 6232
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "d6eed8d71f8bbc22a60d3a963e9a98466e1e5948fae37c4cb54dc0135b0b35e2",
+          "bytes": 2049379
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "0d9b790383b06cff0c72e5d2ecc06dd3b7ec3efd28e8e4159a5b9666a62d1a76",
+          "bytes": 1556274
+        },
+        {
+          "name": "icon",
+          "sha256": "8717967488f23bd840f0632ed2e6fc993f09f92b8861c2f9abf353f398f89a50",
+          "bytes": 20584
+        },
+        {
+          "name": "banner",
+          "sha256": "bc66d13063f5ecdad7a52b57ff91a8964faacad7893d36305a9f04ef29332c01",
+          "bytes": 34704
+        },
+        {
+          "name": "tool",
+          "sha256": "dc64358c00ca2992974b6e6d5891ff38f9f1b11ffaac0e529b6f98182b3a282f",
+          "bytes": 12956
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "5fbc371be54cfa22d85dc11bbae7b06c4a8e55db16e68f2c464f6dcbe4c8c7d2",
+          "bytes": 119102
+        }
+      ]
+    },
+    {
+      "id": "plasma.jolt",
+      "version": "1.6.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "5802cfbc433ae0c02969c9cb2fdfb1bd22c02133407a6e0722a1bc7991ba9a38",
+          "bytes": 290046
+        },
+        {
+          "name": "manifest",
+          "sha256": "b584bfcfbba06ec3c7352f238eb8dc233b91bfad1ed9f44ae5220b714f588cb7",
+          "bytes": 42673
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "27f7501ace6ae2cca23f4f7e5c970111ec7bce10d26de51b75a7805d7de2ba5c",
+          "bytes": 2796144
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "3852ffdfbfac337c24f82f834745c0a16fd6b2a59cbb1202f81a7d67c0ac79bd",
+          "bytes": 3884371
+        },
+        {
+          "name": "icon",
+          "sha256": "e62068e93acbed9bb8ed3bcce19cc77fc3e286d325c3a63510725b265f8f3443",
+          "bytes": 132842
+        },
+        {
+          "name": "banner",
+          "sha256": "76d8c57e489527cf8cf3e2bea5129a2d5b643ca50896b8c4135caf50afa26dc9",
+          "bytes": 60513
+        },
+        {
+          "name": "tool",
+          "sha256": "7c89d8c97ca1b3f566ab19a70f40396e574e3292694ee1c4f3269d68d9bff75a",
+          "bytes": 22710
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "9f929fc6a8d249ba4fee284500ba51d7156cbe424cfce9683fd5d6de2445d434",
+          "bytes": 1743259
+        }
+      ]
+    },
+    {
+      "id": "plasma.kraut",
+      "version": "1.7.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "3b935360f9cc3873cdd4279005f8f67e467eacebce72462ce63797fd0e8eb8a7",
+          "bytes": 7903
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "da1637f8b84ce4a841ec2c46cb97fcf7e3c1ae7fd7fc567708ce6aba6c536b28",
+          "bytes": 428184
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "113a3563f805c34080db4b35c5c07a7a380dd41dca570ff62f9ae33deff793e8",
+          "bytes": 253231
+        },
+        {
+          "name": "assets",
+          "sha256": "aa72fca79dd8198d4182f5b242bb657ff9629b779ec0317e7536cfaef1b6d727",
+          "bytes": 26362
+        },
+        {
+          "name": "localization",
+          "sha256": "d251f0eaf755945b6c74b84f2b464151a7e124c5e0dcce89d3a6db9a4d26ba56",
+          "bytes": 6443
+        },
+        {
+          "name": "icon",
+          "sha256": "54143436ddf2443f283a7f1e501335cee9217d7323cd9895ceb68f84a3fc0d66",
+          "bytes": 27619
+        },
+        {
+          "name": "banner",
+          "sha256": "7685f5a9ed4560b3fb2902872670e6b0cad8da649608fefa48af6036309949ec",
+          "bytes": 39648
+        },
+        {
+          "name": "tool",
+          "sha256": "9dc18a53eac4eabf59b17b5f2a167ce494161023c7e8707f91ea92236165489b",
+          "bytes": 6166
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "5555c18cc211d340ee2781db89c05afc91727c13689e0fdddfc6b0b867b655b7",
+          "bytes": 159403
+        }
+      ]
+    },
+    {
+      "id": "plasma.materialx",
+      "version": "0.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "a0551ee85eabc9d5f94fa368b4aa002dce9fbe321dfe71417725dde180cf3afe",
+          "bytes": 15888
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "96e9c7ca0b7411dc46368f902352d1c28758890708a1596ab2d2078c73e8161b",
+          "bytes": 690242
+        },
+        {
+          "name": "icon",
+          "sha256": "a7ea415a10fcf5c5a68e065708bc5558d15a0ac97b063c45a6a7692dfbd8f259",
+          "bytes": 58064
+        },
+        {
+          "name": "banner",
+          "sha256": "2981d2d4669203b6e843739dd26b4b66bca2361ac72ab1b0add1539b45de1fd5",
+          "bytes": 46545
+        },
+        {
+          "name": "assets",
+          "sha256": "4bcccef78e9c19439168c84ee9ada42e98d81561a54217d1517c29f44dbe628a",
+          "bytes": 240559
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "29930f1bec91786c4530ab9bd13f56ef6aa3eac65a9914ec332fc78c182402c0",
+          "bytes": 139940
+        }
+      ]
+    },
+    {
+      "id": "plasma.mcp",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "e8eb025f876c420601f60cb251479718483b74547e244c85f6c23dfd5689aecd",
+          "bytes": 2516
+        },
+        {
+          "name": "icon",
+          "sha256": "ac574119043d7adbf166c5391f37c7b095e22cb5c31d8301e395601ba2cf5041",
+          "bytes": 36689
+        },
+        {
+          "name": "banner",
+          "sha256": "0a850dc0ef0554f82823c6720ce818c262a03118f0efc2a4eaaad8d210cb9260",
+          "bytes": 45132
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "ad0978f434cd81dc7be07c53dc22af1fd940122f95fe326f4942ce050eadbbc2",
+          "bytes": 387267
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "6c1c5e9edd8cfdf3f063d50e040ab524ddf4477109b1e6e5c7042822625d6438",
+          "bytes": 25429
+        }
+      ]
+    },
+    {
+      "id": "plasma.modeling",
+      "version": "0.5.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "63c009d522aaaba9a7ba3195af710bf0fb8ed5a3cb674f69a9d38bf8845a4a65",
+          "bytes": 16983
+        },
+        {
+          "name": "manifest",
+          "sha256": "8cf6c7ceb9ecc284f9c88e21d5ddae7b3db54088a16cf84e65562d9dfca5e879",
+          "bytes": 9000
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "d8dfa705ba62027bc164a2419ada899ba0f8359e0435d7800b24be40e60992df",
+          "bytes": 671350
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "13843233c7b2a94ec7ad8d7119c5c3399fb564d5ef552cae23faa51461e65753",
+          "bytes": 1077867
+        },
+        {
+          "name": "icon",
+          "sha256": "d45739e0408b3ecd4a6bcd7007d3befff5559cb9f25e4719a4ed7c9d143be973",
+          "bytes": 26458
+        },
+        {
+          "name": "banner",
+          "sha256": "39f0f712ea77a605522c5804547a18f2bccde40747db036175fe1104048995c5",
+          "bytes": 38184
+        },
+        {
+          "name": "tool",
+          "sha256": "3f83182e33d6441716cd14e9e00b9af3f025d7dc219530182d6651d2869523cd",
+          "bytes": 59935
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "101ca157b48055523e6b2c55f11d93da945f262cfdab04579f0956862edfb9cf",
+          "bytes": 125510
+        }
+      ]
+    },
+    {
+      "id": "plasma.networking",
+      "version": "1.7.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "1863abbb7b3bbcb07c6eba0773323d68bbe108ed9382633065989ed6be66cc4b",
+          "bytes": 5294
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "922aa76d3418170f9bf8bb6453198fc1b83b2ef8f1edca83ed1115602d48d10a",
+          "bytes": 895461
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "dfdd58324637edbc95445bbd9af1f8817cd10c9b2acedaf16ad514514b6cca4a",
+          "bytes": 631189
+        },
+        {
+          "name": "tool",
+          "sha256": "8eba17e7ab7347e944c12239bf950a21b7e5d9b8d99656b0cc4672d137d67e56",
+          "bytes": 5330
+        },
+        {
+          "name": "icon",
+          "sha256": "9b2c4ed6f7464bb8c5332ccaac9b96c1cd646484777afd29874e6ddf92297f2e",
+          "bytes": 50344
+        },
+        {
+          "name": "banner",
+          "sha256": "59a2fdc49cca6d3e147513f0081d07f503c2380e9765e5a38e077cd12bf569ec",
+          "bytes": 52727
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "86280f279b63f38c021e647ef51b39471aab275600d5272379a4ad21ea56fcc0",
+          "bytes": 179326
+        }
+      ]
+    },
+    {
+      "id": "plasma.openxr",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "16a721b3b1d1d9c75bdb4cfdf38e2231a3c45afca3dce0db9e4bd21202983075",
+          "bytes": 2965
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "fffc4584c5f17c686baec3ba0375d76bed1c45c9b075986124ff2e01ff8ba90c",
+          "bytes": 691217
+        },
+        {
+          "name": "icon",
+          "sha256": "1f62d765474b6821b2b7028f106b0001d9ac2a92c8e5031efa87113c0fb0f294",
+          "bytes": 32064
+        },
+        {
+          "name": "banner",
+          "sha256": "aa0a93421fff9a6cecac6ea7ce2f5f184279136d4a937ea1c2c6487b9aaf999e",
+          "bytes": 46088
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "b58da6ca299a70a2888059cc0ef721961cb987e780276523fd111fb5531f446e",
+          "bytes": 27142
+        }
+      ]
+    },
+    {
+      "id": "plasma.particles",
+      "version": "1.12.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "2cefbb25aaf27f9d51e345381ac9aa557654665a9cb9e558c5f95c5912eba9a8",
+          "bytes": 51546
+        },
+        {
+          "name": "manifest",
+          "sha256": "b346b7d01884b151c3f298134d528e4e4db8a9390fa13ecb1abc1e48cd528439",
+          "bytes": 9191
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "b324a68a62376e6cccb43a2a1eeeebe84e4f79433c4a4b368d2a79144fe9b979",
+          "bytes": 1113302
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "55dc448a49446aba4f0a2e85ede3dfbcafb6800141235bebd2622dc644c3f184",
+          "bytes": 1240332
+        },
+        {
+          "name": "icon",
+          "sha256": "3b97187bb13cf2f8d8d5a5c6be873e5e8222e7df91853139c72dcffa563ea996",
+          "bytes": 52268
+        },
+        {
+          "name": "banner",
+          "sha256": "dbd8bd83ab4a34da1910b83a7178067e1c7652147f35087dbc070aad3360961a",
+          "bytes": 48672
+        },
+        {
+          "name": "tool",
+          "sha256": "3e27b6e88172f581a0157800653e432030c44840092091440f16633bbca1d4ff",
+          "bytes": 3517
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "8d3ae72ef08569713669de59dd27b7a778d9ea51051c0a632c1a0786912f0040",
+          "bytes": 326034
+        }
+      ]
+    },
+    {
+      "id": "plasma.procgen",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "f97ffd2485b22bebaa571e21cbe6ecca22a9c2b718cebedd4adc0f8a9b2751d4",
+          "bytes": 14373
+        },
+        {
+          "name": "manifest",
+          "sha256": "6909316ae155ad9065bb2a10eb2f8bf87394a0edc5b2cea34c7839f0803bc193",
+          "bytes": 3763
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "22457d8f1b431008cd1dba234bdb4fb2b3c354ab1821400ab1060ecf144e47da",
+          "bytes": 416184
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "569d27c1d1336e0b686dc8ba44ca91e925ab22632fc7d32df0501ae6e94d3167",
+          "bytes": 185377
+        },
+        {
+          "name": "icon",
+          "sha256": "f4d0f6147b481c7aab78c41757b1f42de8b71d99a0daad396c315ba190667700",
+          "bytes": 22894
+        },
+        {
+          "name": "banner",
+          "sha256": "738d9ef9c09ac9956a77047f28cd5169b369c0821e5d87093df0bd967eecac76",
+          "bytes": 42497
+        },
+        {
+          "name": "tool",
+          "sha256": "6c3229290f3b44068fb0e3f981552523392a4d1da3690fe55bfd7a7664a10ea3",
+          "bytes": 2576
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "8b4a2cdf0be9a5a35ea55737e5c99317d29e53b8f45ecc6de6df7718e9b3c2da",
+          "bytes": 45361
+        }
+      ]
+    },
+    {
+      "id": "plasma.renderdoc",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "0b4031586d163d5c775437f68698d914ff0db54f968b5075b2275cbce3d498a9",
+          "bytes": 2977
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "c5c19464e50be3d7639de5ecb2ab55ee7ea8d1bd8803cbd0cdb7019aa8b1ee87",
+          "bytes": 25719
+        },
+        {
+          "name": "icon",
+          "sha256": "68aa99d64e04b5de2d358a220f61d4d22d5c47adaf5e5f8cf8d8c3a7b4bd641b",
+          "bytes": 18672
+        },
+        {
+          "name": "banner",
+          "sha256": "4ed86ca7fd25425c01d2f565e23af4c8cfbf91b1fa7019142365fa82096e5352",
+          "bytes": 39256
+        },
+        {
+          "name": "tool",
+          "sha256": "d4354e2163bd84dede6cba5ea15beab9ec81abcd15eae839b0e274a9380e4053",
+          "bytes": 9591367
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "827bcc3937646858f8dc64f4ffc7baaea5d9de52673f54280fe51dffc5b88538",
+          "bytes": 13946
+        }
+      ]
+    },
+    {
+      "id": "plasma.riglogic",
+      "version": "1.1.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "f0f776e80eb485b08ffaf1abaf18c2f6834f6d417c639e8f79ca1a8b0c12c7d4",
+          "bytes": 13117
+        },
+        {
+          "name": "manifest",
+          "sha256": "29accf0b3b8563c8d8ae271f59b38ebbd0762f44636cb9c30f5704b7c5677e3e",
+          "bytes": 2936
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "81f601b111528915171e244ca1393a59607d5d5c41b25eac2ce8a240a7f87c55",
+          "bytes": 1463124
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "5bdcf0298b48493dca0e14ae4e779a6f48dd7b975005b8fb4fedade989387ad1",
+          "bytes": 1291140
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "c48d7d6eedf9d15ad52b7330bb5943360cae3c9aba8ab447f58482d2421abc94",
+          "bytes": 27178
+        }
+      ]
+    },
+    {
+      "id": "plasma.rmlui",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "477a56c106f6fc6d11a0aff83e6fd8cb253283ee89ca352eabebc1ecdf163480",
+          "bytes": 726655
+        },
+        {
+          "name": "manifest",
+          "sha256": "6118f726a48c2e686e337e940a53c8dae6668102b1352278b5f31f91583706af",
+          "bytes": 16496
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "02a6c74be9945d3f4974fc698e22e1d67db71cc2f5ed9e4a6738eb28d8cbf999",
+          "bytes": 2352181
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "e77bde920bec32e1c3d0e008804adf348a02b29d19ffa338695b566cffa11fed",
+          "bytes": 3546214
+        },
+        {
+          "name": "icon",
+          "sha256": "ef7fe6bd2dc1a77ab83aa594a080ea465ac4bfd3e9f6d56032b1f980a13834a3",
+          "bytes": 62650
+        },
+        {
+          "name": "banner",
+          "sha256": "1dae90758b59989423564e26763046fa6b6fc7f84fd162d8bf57ec273cd23253",
+          "bytes": 41927
+        },
+        {
+          "name": "tool",
+          "sha256": "8ae25ce3576e2b76eba4695c6c7d82f86eec9316eca099c8a1a64cd33ed896e5",
+          "bytes": 1646
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "3c279d8f39ee7cfb946648ffd75f1daa0ff5794d075c7bf2196ff30cc6124ed4",
+          "bytes": 573541
+        }
+      ]
+    },
+    {
+      "id": "plasma.sequencer",
+      "version": "0.7.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "e798c81985f48c6f09239b6e0197827127b4dc79d59ead6e443ed6083d940253",
+          "bytes": 4905
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "66a92f637f0bb5eb12ff4c0fc52c8805e582e9d6ec0944bbc0c58c69dcd28f5e",
+          "bytes": 367701
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "f5ae7cc97a30652006c5471592a61c26e213386f400fac59329a17bb38ec9eef",
+          "bytes": 884627
+        },
+        {
+          "name": "icon",
+          "sha256": "7f3652f7bb1a8dad6d504b6a7100199f1d57ed604f6dc8ef798cdeaaf814ef82",
+          "bytes": 30074
+        },
+        {
+          "name": "banner",
+          "sha256": "55f63852fb9143fb98dc0a82adfd388097533c7d1189263151a066838151ce1b",
+          "bytes": 44481
+        },
+        {
+          "name": "tool",
+          "sha256": "4ee0a1ff63e29843edf6fe4a941da2adce5413407b7041ce1cb9227163b8688b",
+          "bytes": 1208
+        },
+        {
+          "name": "assets",
+          "sha256": "f7b405cf2e89cdcc243b5eb82ab0173957833c5437ea66dd12bdd2772ddcfa44",
+          "bytes": 1819
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "570171448e4cb1d6418f917d75bab22a6e28ca4130184f314b16fc304a8e2529",
+          "bytes": 103362
+        }
+      ]
+    },
+    {
+      "id": "plasma.steam",
+      "version": "1.4.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "aed16c20e7c8ffcded03b4fb4b40f998f7bf149ea76e34cfb86e59b235462141",
+          "bytes": 2833
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "aaa160688eb02302ae53c2dd938ab8dac64359938b450e3296e2d5acdf796cf9",
+          "bytes": 145983
+        },
+        {
+          "name": "icon",
+          "sha256": "77fcd36be3776cd0528c30a99d5b7ad7f1aaadeee6c40de67aa95fa4c3167dcd",
+          "bytes": 36782
+        },
+        {
+          "name": "banner",
+          "sha256": "226279f15ea279ac4e11ff4971f33b8a9af5ed97052c6f9e41c3acb38e64bd2a",
+          "bytes": 42900
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "40cdf5513a2485b9d2603dd426ae2e843be4b50480907d252fd15e388e4dacca",
+          "bytes": 14204
+        }
+      ]
+    },
+    {
+      "id": "plasma.steamnet",
+      "version": "1.1.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "782b7b1601bedf934aa49db8056094edef7a12cc1eec60c8056383fa0f9d44fb",
+          "bytes": 2624
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "f558d694182d9cbaa8fa4f766cb88bf9c67004aaef84a4867d87cd9d84ee560f",
+          "bytes": 56468
+        },
+        {
+          "name": "icon",
+          "sha256": "1806b757bdbe2947d04d8d872a92bc69bc9f7e46201d171b0562174aac881f46",
+          "bytes": 36788
+        },
+        {
+          "name": "banner",
+          "sha256": "330b87a62485eb74642a089567749db819448f00b63b81e79efa09c406e54a8c",
+          "bytes": 42906
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "e147b00e928bc0531ed894c68edd930b07fdc3b6b52cc38441b0a317b165c840",
+          "bytes": 5391
+        }
+      ]
+    },
+    {
+      "id": "plasma.terrain",
+      "version": "1.6.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "464fe73aef2230a5de5ccfcc72f0dafd3d37b71dc15d73f2c72494b9f25de022",
+          "bytes": 86318
+        },
+        {
+          "name": "manifest",
+          "sha256": "61be65b29aa16fd1ed787739af064d08d207effd415986236111fe55badea985",
+          "bytes": 5614
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "5bed064045a18756512fd16ff89515e62a8e7059f65b415a8b2fb4f8b3b7f7c0",
+          "bytes": 301973
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "297dafaab9bfb269a56e54f5e8ba6f1ebfe9b9baa83a85cab433d1d8be052f25",
+          "bytes": 445396
+        },
+        {
+          "name": "tool",
+          "sha256": "ba3f1e6d7ccb963eb14d0e7be20a3ec6474919c755d9f063940f0513bc6d49fb",
+          "bytes": 2185
+        },
+        {
+          "name": "icon",
+          "sha256": "b4da956b7c5176b8c032a37d61f7cc88561ee34f53765ae1f418339d133c050b",
+          "bytes": 28504
+        },
+        {
+          "name": "banner",
+          "sha256": "15253bdc9de5c334b8746e91d229f577cbf23addd4794cf23a3260f44bba3685",
+          "bytes": 37208
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "a61464c471d2abeaf9c196118f4960e93936b81be25201941208e6714af4d5e1",
+          "bytes": 107702
+        }
+      ]
+    },
+    {
+      "id": "plasma.usd",
+      "version": "0.5.1",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "c8840a7935d2f2175deb61c27e47b6eb113a7122cd6802e72baaaf4b20a2279f",
+          "bytes": 82856
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "3ba9a8c79a3e90773aaa75d33869b7437c891e2f471a3fb130866a667ef69c7b",
+          "bytes": 12891844
+        },
+        {
+          "name": "icon",
+          "sha256": "1a9b214098a1f3e980cc7899b9f950a6f5887dfface64a576426f75a2d2f66c9",
+          "bytes": 34630
+        },
+        {
+          "name": "banner",
+          "sha256": "fff569659828751448ecdd2d16f48f3a0df0a6e4d5768bffcfaa49c410b3f194",
+          "bytes": 41241
+        },
+        {
+          "name": "tool",
+          "sha256": "cdd162847235ce812821ae9a6eff38bcb7144210a9be2a08a5304c2d8c60b457",
+          "bytes": 6300
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "8500cf42afefb3202e07afe3b9def1a869a6b10de21474085856e99168875609",
+          "bytes": 3090241
+        }
+      ]
+    },
+    {
+      "id": "plasma.vegetation",
+      "version": "0.6.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "908d2bfe14ae84f3e8cec3b9803941317bb4f2f8889f81a7a8733b4b1c4d40af",
+          "bytes": 46806
+        },
+        {
+          "name": "manifest",
+          "sha256": "47f7d8a998ce0fc9e6dad5406cac34c67ae5b2625f59e2682cbe6ca48ef4b214",
+          "bytes": 5913
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "9f9cfebd35f00313198709a79a32d01780f5cf2ca9d28d05804ed45d15fcf103",
+          "bytes": 644853
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "a5b5aa2cfd5e8263cfc4fc2f27a41bff73c035e06ac53d3ee9c75c7018babde0",
+          "bytes": 856131
+        },
+        {
+          "name": "icon",
+          "sha256": "ba1bb8c01432e6593c724d58a0b088758be8da46d9d934a3656ef06e10abe2a1",
+          "bytes": 36620
+        },
+        {
+          "name": "banner",
+          "sha256": "8ebf11663969a85b2e75ecea8cc4bbe559a345ab5d852a4f7b958ba3f9dc120e",
+          "bytes": 43621
+        },
+        {
+          "name": "tool",
+          "sha256": "af8c06905a34c1ddcef683a4a3004119c423860004dd0a8168f68a060b1536d0",
+          "bytes": 5405
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "833f857e2168d300700d734d1f9c644822ab455f32928a8aff7ea5303520a676",
+          "bytes": 140653
+        }
+      ]
+    },
+    {
+      "id": "plasma.visualscript",
+      "version": "1.5.2",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "77f7ba4417f3aa27605d710346b9971692815de41daef6a1fdb9d57968e08a62",
+          "bytes": 4083
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "5e0d900ec8210bb362a42939deed4eb5fd1f8e992c257b3ddbe1b6b55ac7b9d6",
+          "bytes": 297418
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "b9a29d4b27307281783898f4fae9095a765c411ebeb02cca6ee8e4ea89d105f6",
+          "bytes": 594298
+        },
+        {
+          "name": "icon",
+          "sha256": "7ed81a9f3b29d02b98c62163dd130236ea7746cbd60a2e6f5517528d8a96770e",
+          "bytes": 35907
+        },
+        {
+          "name": "banner",
+          "sha256": "67f70c6fdaaf6e969c2cad742d13bd35895d1bcd8809b43bc1b8b1b09b362747",
+          "bytes": 45332
+        },
+        {
+          "name": "tool",
+          "sha256": "1652180f927fa279fd8149bdb08b29b2a312666d1f20f66b30199de40374434e",
+          "bytes": 5696
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "da9a1c235356fdf7f315f5b681f78d4ad0456627d8c8c36a386e487211d830ae",
+          "bytes": 69683
+        }
+      ]
+    },
+    {
+      "id": "plasma.water",
+      "version": "2.2.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "5b7e7fe740d992ae75cb9aec1b9ba6b363264249f32daa7ddc302880fce6db67",
+          "bytes": 6874
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "e25d1797aeded0f35e2e5dbc765819e0d766cc479c0f6145bc152ef950e4db32",
+          "bytes": 519277
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "50f3f57d3cd3b23627d56529ec4a134621278095c15316a42c6e5051bdb344ec",
+          "bytes": 697939
+        },
+        {
+          "name": "tool",
+          "sha256": "d40eff84c9a482f45b3a4907d68c7457244cfde2b83a889ff24b889313315ad0",
+          "bytes": 3546
+        },
+        {
+          "name": "assets",
+          "sha256": "5d7ed5f4ccbbd64743391f3d6cdc2a9c4291fd3b84970a13757e6ac18e1ff4ec",
+          "bytes": 63077
+        },
+        {
+          "name": "icon",
+          "sha256": "36b6ada5a31c22df6934c857ff88688496df2c0e868693d7fb335f507f55a453",
+          "bytes": 35132
+        },
+        {
+          "name": "banner",
+          "sha256": "e4738313c2d5d58debfcad7e15c3278028217dc9cf70ca96430081711fe1a9b4",
+          "bytes": 42439
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "9e4ad04db6eee1c70b6a965d1cd8044fef0272084e40d78040915055b7994e97",
+          "bytes": 105299
+        }
+      ]
+    },
+    {
+      "id": "plasma.xboxcontroller",
+      "version": "1.5.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "2714e687d46d5c710b0e92552f911489e1ebfebcf55b56f88c56966c7053865b",
+          "bytes": 1972
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "6eea15e716ed29c9e6a0426e446408f1c958a77e82ebc6a026b02d63c9e38371",
+          "bytes": 24530
+        },
+        {
+          "name": "icon",
+          "sha256": "5609648af86915deb784881eeefbfec52eeb1ab38d7012b7d51f03ed3284ac27",
+          "bytes": 75844
+        },
+        {
+          "name": "banner",
+          "sha256": "2df8b48b20ab35bc6d1087a798a0882ef4fb8a9025d607c729eba1ba004d507e",
+          "bytes": 54254
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "94ef4364c74f56441cb910da91d782bcbcafc5c5cc78d4c4374863ee6f21055c",
+          "bytes": 3268
+        }
+      ]
+    },
+    {
+      "id": "plasma.xess",
+      "version": "1.2.0",
+      "components": [
+        {
+          "name": "manifest",
+          "sha256": "6264e0351f24dcf15f9d8823d93a4aa45784a0bd79f8a364165eccc96f62393d",
+          "bytes": 2293
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "79634a5e5b5b5e506135dbd8f53e40046561c9b1ca730acc8e2fe74f653da7c4",
+          "bytes": 73109648
+        },
+        {
+          "name": "icon",
+          "sha256": "1ce6d6a92234ceab4512d12d58a2314ac3688d9e7aa1a6ad6938bb1f2089d723",
+          "bytes": 4031
+        },
+        {
+          "name": "banner",
+          "sha256": "2b30f527310653e50f40c8dc13992c15bac11f96aab8929faca859ad563d9d39",
+          "bytes": 13688
+        }
+      ]
+    },
+    {
+      "id": "plasma.xrtoolkit",
+      "version": "1.2.0",
+      "components": [
+        {
+          "name": "assets",
+          "sha256": "1d9da5f77aacffc9c8a2e195986bbe57393c22e00c08b15fc45ffe96e69b621f",
+          "bytes": 58361
+        },
+        {
+          "name": "manifest",
+          "sha256": "c3321cacc4c794a4d078d9fa76271f8225a3ada5f8f037aabb7bb40066363403",
+          "bytes": 3210
+        },
+        {
+          "name": "runtime-win64",
+          "sha256": "df24bca7f87435dedebbffa8635b45c41082ca6d69c01cc7c076a6e71ebec24a",
+          "bytes": 156050
+        },
+        {
+          "name": "editor-win64",
+          "sha256": "228b4cc190d3e7333170ea026f26dc360286a806dd6de2c55f7e721903ed5c33",
+          "bytes": 29667
+        },
+        {
+          "name": "tool",
+          "sha256": "3a0fcf01a14d1d1b6d8e6ce2935590776fb355c06f21d9bab4d4105f9d621b2e",
+          "bytes": 2038
+        },
+        {
+          "name": "sdk-win64",
+          "sha256": "6050e30c4d63ebf37735ce4d614df8a18153e2dfdd21ef1be5c56847838d52bc",
+          "bytes": 22653
+        }
+      ]
+    }
+  ]
+}
