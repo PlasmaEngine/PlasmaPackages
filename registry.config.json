@@ -23,6 +23,6 @@
     }
   },
 
-  "channels": ["stable", "beta"],
-  "_channelsComment": "Only versions on these channels reach the published index. 'dev' is deliberately excluded."
+  "channels": ["stable", "beta", "dev"],
+  "_channelsComment": "Only versions on these channels reach the published index. Editors only offer a version whose MinEngine/MaxEngine and ABI tag match them, so dev builds for a newer engine stay invisible to older editors."
 }
